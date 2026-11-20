@@ -1,0 +1,75 @@
+{
+  "boundaryID": "BRA-ADM1-14911670",
+  "iso3": "BRA",
+  "level": "ADM1",
+  "name": "Brazil",
+  "canonical": "State",
+  "yearRepresented": "2006",
+  "licence": {
+    "stated": "Creative Commons Attribution 2.5 Generic",
+    "source": "commons.wikimedia.org/wiki/File",
+    "shareAlike": false
+  },
+  "drawnBy": "geoBoundaries, Wikimedia Commons",
+  "drawnByURL": "commons.wikimedia.org/wiki/File",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 12, 2023",
+    "sourceDataUpdateDate": "Mon Apr 17 21:17:52 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM1/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1.geojson",
+    "documentedURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRA/ADM1/geoBoundaries-BRA-ADM1.geojson",
+    "bytes": 4326497,
+    "sha256": "7932f0b6b13cc091c6e1b1900283acbd2becc8bc904be3335e549085344e9302",
+    "retrieved": "2026-11-20"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 5,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 5,
+        "bytes": 862993,
+        "sha256": "2702a8b0251b3cfe47a364c2dd9701c74af8dc227072da966857276d66a141fb"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 6,
+        "bytes": 978814,
+        "sha256": "c1a0c63e1bdd1fe99f70100007b688b9d18049250ff6f7f5a37bee49c9838831"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 9,
+        "bytes": 955944,
+        "sha256": "5954353cf0828b5cc675bed0668968dad453e00c3591978ccc8c254daad4f029"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 6,
+        "bytes": 876805,
+        "sha256": "beec03d5c976c532b6b4acd5375d201741794930bd0313c89ef33a0c20231c9a"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "units": 1,
+        "bytes": 196995,
+        "sha256": "88635b8b7e7cc2ad379d600c3df002a6a1ff5553a4cf1945df2859fe47b0dc49"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 27,
+    "admUnitCount stated": 27,
+    "match": true,
+    "units in the parts": 27
+  },
+  "reviewed": {
+    "last": "2026-11-20",
+    "next_due": "2027-05-21"
+  }
+}

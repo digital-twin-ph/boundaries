@@ -1,0 +1,2 @@
+shapeID,shapeName,shapeISO,part,point_lon,point_lat,west,south,east,north,area_km2,vertices,bytes
+89611731B11651679765342,Republic of Sierra Leone,SLE,p001.geojson,-11.88008,8.46144,-13.30901,6.92338,-10.27056,9.99925,72612.778,9194,364922

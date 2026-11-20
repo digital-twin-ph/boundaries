@@ -1,0 +1,105 @@
+{
+  "boundaryID": "USA-ADM2-52423323",
+  "iso3": "USA",
+  "level": "ADM2",
+  "name": "United States of America",
+  "canonical": "Counties",
+  "yearRepresented": "2018",
+  "licence": {
+    "stated": "Public Domain",
+    "source": "www.census.gov/programs-surveys/geography/technical-documentation/naming-convention/cartographic-boundary-file.html",
+    "shareAlike": false
+  },
+  "drawnBy": "United States Census Bureau, MAF/TIGER Database",
+  "drawnByURL": "www.census.gov/geographies/mapping-files/time-series/geo/carto-boundary-file.html",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 12, 2023",
+    "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/USA/ADM2/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/USA/ADM2/geoBoundaries-USA-ADM2.geojson",
+    "documentedURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/USA/ADM2/geoBoundaries-USA-ADM2.geojson",
+    "bytes": 10500644,
+    "sha256": "81fdd384df8012e5007ed2994a8ab306352f3c48e32cd8ea99182195e8647f43",
+    "retrieved": "2026-11-20"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 10,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 378,
+        "bytes": 995085,
+        "sha256": "a671b74a66512ddd4e17764b0de26c8a5f5cc711c329e37803194f752d0f5ab5"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 505,
+        "bytes": 1000027,
+        "sha256": "59c04f73374dc8a0ec3ef504bb50e9788ebd260d64bc1ebb714119127f9d1fba"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 210,
+        "bytes": 1000368,
+        "sha256": "78e204b9546a6273088ebd35db665d38fe27a798cd4e00eaf14fecf81fed3867"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 494,
+        "bytes": 997553,
+        "sha256": "35c0222304d4fd184006dd361d77171a9fe5fd3d3ca5d7e01d10fd24227e917d"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "units": 168,
+        "bytes": 985600,
+        "sha256": "3c18813ba153cbc325d224a96cf2fa5c62c3f3ec399f45a3e0502ca2f932c411"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "units": 157,
+        "bytes": 997965,
+        "sha256": "f9c08d91846533456933972f3f5f42fe0abbe78ab22bb12e84b01a796e0eaeee"
+      },
+      {
+        "file": "parts/p007.geojson",
+        "units": 471,
+        "bytes": 997069,
+        "sha256": "3722ddf7c54ed183da70c3d20db38f73f41f46640d487ffcdca9635b0f269724"
+      },
+      {
+        "file": "parts/p008.geojson",
+        "units": 367,
+        "bytes": 999697,
+        "sha256": "0e663954b21605870d5f25d814e97894c7d2749c3d75a3b27f016622bb1b6c32"
+      },
+      {
+        "file": "parts/p009.geojson",
+        "units": 398,
+        "bytes": 1000027,
+        "sha256": "dc43fd2aa094bdaae5ba188ee2c45a7f496cf488855f1adace93ea84b5dc8108"
+      },
+      {
+        "file": "parts/p010.geojson",
+        "units": 85,
+        "bytes": 254690,
+        "sha256": "578eba691e9109506e6e2970570dd7dcd12428204a185324f7528d930e0e00dd"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 3233,
+    "admUnitCount stated": 3233,
+    "match": true,
+    "units in the parts": 3233
+  },
+  "reviewed": {
+    "last": "2026-11-20",
+    "next_due": "2027-05-21"
+  }
+}

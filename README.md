@@ -1,0 +1,72 @@
+# Boundaries
+
+Administrative boundaries from [geoBoundaries](https://www.geoboundaries.org) (gbOpen), held so that
+[Fieldwork](https://github.com/digital-twin-ph/fieldwork) can list a country's units before any shapes are downloaded,
+and then download only the shapes chosen.
+
+geoBoundaries publishes each level as one file: Brazil's 5,570 municipalities are 76 MB, which has to arrive before a
+single name can be shown. Here the same level is a list of its units (0.7 MB) and 69 parts of at most 1 MB. Rio de
+Janeiro state's 92 municipalities are in 4 of them.
+
+## What each level holds
+
+```
+<ISO3>/<ADM>/
+  level.json        geoBoundaries' description of the level, as its API returned it
+  units.csv         one row per unit: shapeID, name, ISO code, the part holding it, an interior point,
+                    bounding box, area in km², vertices and bytes
+  parts/pNNN.geojson  the level's own features, unchanged, grouped with their neighbours
+  provenance.json   boundaryID, release, licence, who drew it, the source file's URL, size and sha256,
+                    how the parts were cut, the unit count checked, and when it was last reviewed
+```
+
+## The rules
+
+- **As published.** Each feature in `parts/` is geoBoundaries' feature: its properties and coordinates are not
+  changed, simplified or repaired. The build checks that the parts hold every unit of the source file and no other.
+- **The licence first.** geoBoundaries states a licence per boundary, not per source. Each level's `provenance.json`
+  names it and whether it is share-alike. A level is a folder of its own, so a share-alike level (the DR Congo's ADM1,
+  ODbL from OpenStreetMap) is never mixed into another's files.
+- **Parts group neighbours, not provinces.** Units are ordered along a Hilbert curve through each unit's interior
+  point and cut into parts of at most 1,000,000 bytes. Grouping by province would need the ADM1 level, which may come
+  from another source under another licence.
+- **Pinned by content.** geoBoundaries' boundaryID *"changes only if the underlying data changes"*. A level here is
+  the boundaryID in its `provenance.json`; a new one is a new build, never an edit.
+- **Reviewed every six months.** Each level's boundaryID is compared with what geoBoundaries currently publishes. A
+  change is reported in `REVIEWS.md` and rebuilt from the new file; nothing is replaced silently.
+
+## Levels held
+
+Started with the levels Fieldwork's worked examples use.
+
+| Level | boundaryID | Units | Parts | Licence | Used by |
+|---|---|---|---|---|---|
+| BRA ADM1 | BRA-ADM1-14911670 | 27 | 5 | CC BY 2.5 | |
+| BRA ADM2 | BRA-ADM2-56859067 | 5,570 | 69 | CC BY 3.0 IGO | Dengue in Rio de Janeiro state, 2024 |
+| COD ADM1 | COD-ADM1-28894549 | 26 | 6 | **ODbL 1.0** (share-alike) | Ebola in the DR Congo (started) |
+| COD ADM2 | COD-ADM2-63176286 | 189 | 6 | CC BY 3.0 IGO | Ebola in the DR Congo (started) |
+| KOR ADM1 | KOR-ADM1-68945753 | 17 | 1 | Public Domain | MERS in South Korea, 2015 |
+| RWA ADM1 | RWA-ADM1-91480417 | 5 | 3 | CC BY 4.0 | |
+| RWA ADM2 | RWA-ADM2-39286606 | 30 | 6 | CC BY 4.0 | Population models beside a census |
+| SLE ADM0 | SLE-ADM0-89611731 | 1 | 1 | CC BY 4.0 | Measles in Sierra Leone, 2019 |
+| USA ADM1 | USA-ADM1-66186276 | 56 | 10 | Public Domain | Oswego, 1940 |
+| USA ADM2 | USA-ADM2-52423323 | 3,233 | 10 | Public Domain | Child asthma and ozone in New York City |
+
+All from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
+[wmgeolab/geoBoundaries](https://github.com/wmgeolab/geoBoundaries).
+
+## Building a level
+
+```
+python scripts/build.py <folder of saved geoBoundaries answers> BRA/ADM2
+```
+
+The folder holds the API's answer and the level's GeoJSON as they were downloaded, with a `RECORDED.json` giving each
+one's URL, size and sha256. The build fetches nothing and refuses a file whose sha256 differs. It needs `shapely` and
+`pyproj`.
+
+## Citing
+
+geoBoundaries asks to be cited as: Runfola, D. et al. (2020) geoBoundaries: A global database of political
+administrative boundaries. PLoS ONE 15(4): e0231866. https://doi.org/10.1371/journal.pone.0231866. Each level also
+names who drew it (`drawnBy` in `provenance.json`); cite them under the level's own licence.

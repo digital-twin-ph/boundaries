@@ -1,0 +1,459 @@
+{
+  "boundaryID": "BRA-ADM2-56859067",
+  "iso3": "BRA",
+  "level": "ADM2",
+  "name": "Brazil",
+  "canonical": "municipality",
+  "yearRepresented": "2020",
+  "licence": {
+    "stated": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "source": "data.humdata.org/dataset/brazil-administrative-level-0-boundaries",
+    "shareAlike": false
+  },
+  "drawnBy": "Instituto Brasileiro de Geografia e Estatística (IBGE), OCHA ROLAC",
+  "drawnByURL": "data.humdata.org/dataset/brazil-administrative-level-0-boundaries",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 12, 2023",
+    "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/BRA/ADM2/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/BRA/ADM2/geoBoundaries-BRA-ADM2.geojson",
+    "documentedURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/BRA/ADM2/geoBoundaries-BRA-ADM2.geojson",
+    "bytes": 76016544,
+    "sha256": "96ea7bcc19deb6cdac5afa0f36be31d26767b92bc0e1db568b1b6e943df9a9ed",
+    "retrieved": "2026-11-20"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 69,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 81,
+        "bytes": 1000027,
+        "sha256": "4f7587de9eb3c8468bd9529cd7b8bfcefe1fd9e55f5dcbc006f9ae2db691e261"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 99,
+        "bytes": 985632,
+        "sha256": "48ea67a56473b061a1ceb259a66e674f1c8025e28bc8da1fb8b321a60a4df3d4"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 92,
+        "bytes": 995580,
+        "sha256": "226e3859ffc0831eec9eb9006da5c8e48f69ddee6e6cc5b7aefddf7c5caac91c"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 132,
+        "bytes": 991485,
+        "sha256": "3b9070e5006e26267b5161403d1bb0d9de83761555242d46cfc24759272a832d"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "units": 132,
+        "bytes": 990520,
+        "sha256": "33e82e521add385f0427a521a83d4997657123dbffcc48e0442fa2ef42b344d8"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "units": 74,
+        "bytes": 989758,
+        "sha256": "1053c4bbb422c4e30d99fafbc191b9655f0f60d1731971256c87c58287246a23"
+      },
+      {
+        "file": "parts/p007.geojson",
+        "units": 73,
+        "bytes": 995461,
+        "sha256": "662c072ef1309a794c15abc09eb6f40daf0f0af5e20154afcb853e06c81f3f09"
+      },
+      {
+        "file": "parts/p008.geojson",
+        "units": 130,
+        "bytes": 999519,
+        "sha256": "f8b6cc41999354bde676150ba6107eb27788ab7bc211b88143094cebc851c78c"
+      },
+      {
+        "file": "parts/p009.geojson",
+        "units": 51,
+        "bytes": 958938,
+        "sha256": "c7deef3099267ab1e6c972cd9fdf27a4f431c34e7f6f20aa748b40685e648cb8"
+      },
+      {
+        "file": "parts/p010.geojson",
+        "units": 23,
+        "bytes": 984833,
+        "sha256": "2b6004089ce8696f6f8d1a5e20254e4d4e04f15ddc212f8f178b50abf5639a31"
+      },
+      {
+        "file": "parts/p011.geojson",
+        "units": 35,
+        "bytes": 993641,
+        "sha256": "e02daf14a90a9b4d7e9eadbb9c021c9c80b183e7aea12eda8cc4af6904257c9f"
+      },
+      {
+        "file": "parts/p012.geojson",
+        "units": 34,
+        "bytes": 976884,
+        "sha256": "f15064c5075f1a7417000e274fd96af4cb920d38d1e3206ce9716244375e0268"
+      },
+      {
+        "file": "parts/p013.geojson",
+        "units": 38,
+        "bytes": 997277,
+        "sha256": "6de0631358dd1a3c2daec2cd956fb79d53f9a8d2131b796ccaa9d0921bddda9c"
+      },
+      {
+        "file": "parts/p014.geojson",
+        "units": 20,
+        "bytes": 937828,
+        "sha256": "6ab53be3badd00520aa24e9a2b625b93eb0ea74b27c021360f6ad92bd9fb6a1a"
+      },
+      {
+        "file": "parts/p015.geojson",
+        "units": 21,
+        "bytes": 932956,
+        "sha256": "3607109e2a2a7899d2e4767aa4c88c857d9dc94de201380413745176cef0ddd7"
+      },
+      {
+        "file": "parts/p016.geojson",
+        "units": 29,
+        "bytes": 998318,
+        "sha256": "11df6b4e8b521425ddf8fbda446a44c9d316816a62185dcd49e7a1bc8102b014"
+      },
+      {
+        "file": "parts/p017.geojson",
+        "units": 15,
+        "bytes": 954293,
+        "sha256": "00a2c4010377611242592f01dd82e8fdfe4461a2dcea13fa4e5dcecb1b6d499e"
+      },
+      {
+        "file": "parts/p018.geojson",
+        "units": 23,
+        "bytes": 981822,
+        "sha256": "4f217120a09cc59a547c07ca46c5babfafa94788a96f18cb640d0b2561f82e8a"
+      },
+      {
+        "file": "parts/p019.geojson",
+        "units": 16,
+        "bytes": 861398,
+        "sha256": "384936d78c582a5fec4d62d94e754c73732d7ec68db3afff9b9b930bc1e800d1"
+      },
+      {
+        "file": "parts/p020.geojson",
+        "units": 14,
+        "bytes": 987753,
+        "sha256": "dc57cbc607ce825fd45e2d59cfc4897bae9d8318e0a7c2ee017ed0f62b457245"
+      },
+      {
+        "file": "parts/p021.geojson",
+        "units": 42,
+        "bytes": 978416,
+        "sha256": "d7b7c64bd899561c64751a2cbd2f266b8b387966e98242409e431ea057830858"
+      },
+      {
+        "file": "parts/p022.geojson",
+        "units": 21,
+        "bytes": 994566,
+        "sha256": "2522df91b21d3f9bf6a3b76fd3bc6c7df404d7282f34cca00b9093e9c67d262a"
+      },
+      {
+        "file": "parts/p023.geojson",
+        "units": 29,
+        "bytes": 955371,
+        "sha256": "bd6daa2d2e9a8c4bbc8dfa2f5ccd01a0043949cc63d1bb6b047a639c29206989"
+      },
+      {
+        "file": "parts/p024.geojson",
+        "units": 39,
+        "bytes": 998757,
+        "sha256": "c67863abbbe3ddf47aeb82960262fe72820e4dae880c12b022706689c27883d0"
+      },
+      {
+        "file": "parts/p025.geojson",
+        "units": 45,
+        "bytes": 988199,
+        "sha256": "25d62abffbc75c58cb5ad19de9b31b58252759776a51fdf2b34b3d9a3589a89a"
+      },
+      {
+        "file": "parts/p026.geojson",
+        "units": 41,
+        "bytes": 999910,
+        "sha256": "e9a0a600a81a12be4f3018d04d6047212fb3b8a660df0749f0ccf2a40dc5d7b8"
+      },
+      {
+        "file": "parts/p027.geojson",
+        "units": 74,
+        "bytes": 998870,
+        "sha256": "82de97382bc73a07ab1803b3779f9da6f3cd8ef832bb036bb1d557463fbd408f"
+      },
+      {
+        "file": "parts/p028.geojson",
+        "units": 73,
+        "bytes": 983657,
+        "sha256": "367b8522ac00b1de09d84ced4ba76271efe11dac946b002fa3188ffc92171fa0"
+      },
+      {
+        "file": "parts/p029.geojson",
+        "units": 165,
+        "bytes": 993632,
+        "sha256": "ae2d880d8991022844327af7e7192ddacf06d2f3e735b36dfe7c7ff7631e0199"
+      },
+      {
+        "file": "parts/p030.geojson",
+        "units": 104,
+        "bytes": 985774,
+        "sha256": "9b316fc64e4caeb2224395a180b78e317207e6b224de6c9b42d947d60a2f65fd"
+      },
+      {
+        "file": "parts/p031.geojson",
+        "units": 75,
+        "bytes": 994708,
+        "sha256": "d1a19ca9ef60aec29b1c2b6db2d1dd6ae5a2c5539caba0c11c6b4c16c3c6bb6e"
+      },
+      {
+        "file": "parts/p032.geojson",
+        "units": 42,
+        "bytes": 932229,
+        "sha256": "bc0b5fb6594bdfe07b0f177bac8c1e9f7e8e2891d952ad0a2e678be5ccc91fc9"
+      },
+      {
+        "file": "parts/p033.geojson",
+        "units": 39,
+        "bytes": 992372,
+        "sha256": "fa11bf88530fd3092fcc71da671ad96d168f1df98a5980d921cce42ab5e03a4a"
+      },
+      {
+        "file": "parts/p034.geojson",
+        "units": 68,
+        "bytes": 975325,
+        "sha256": "4003c4f9696c4b8257282338b9f0a8e1718ee09fa3029650f041ece2347b0f22"
+      },
+      {
+        "file": "parts/p035.geojson",
+        "units": 65,
+        "bytes": 990889,
+        "sha256": "25b1f8a97fec8cd02fe74c40c44b831fc3e885eefd2ee3670729fc265a06989e"
+      },
+      {
+        "file": "parts/p036.geojson",
+        "units": 133,
+        "bytes": 996456,
+        "sha256": "323734c8f86ac5216364fec320f9634ee8f67539d138e2493fa35db33e7373e4"
+      },
+      {
+        "file": "parts/p037.geojson",
+        "units": 227,
+        "bytes": 999691,
+        "sha256": "7b0f14ca471b4bea0191b74d52e21fb445f7003bf623ff65f73c69d8d374fdcd"
+      },
+      {
+        "file": "parts/p038.geojson",
+        "units": 148,
+        "bytes": 992168,
+        "sha256": "9d353efe7cae9bb112bfb839719a402b84ad4e6303e4a600b1c4f7a9803fee36"
+      },
+      {
+        "file": "parts/p039.geojson",
+        "units": 156,
+        "bytes": 1000025,
+        "sha256": "38e7f04da8eca8c82cee31160fac57f634a2c4c5b2b202358a5eba1b19ae6886"
+      },
+      {
+        "file": "parts/p040.geojson",
+        "units": 220,
+        "bytes": 998990,
+        "sha256": "8ea80c947020cb47468456c8418a11775f4b0d87ec11ccfaa5005913d3a8c6f3"
+      },
+      {
+        "file": "parts/p041.geojson",
+        "units": 154,
+        "bytes": 999847,
+        "sha256": "f09186e3ebbf635ec47f328c24b2e2b1d1e3377aa420d5578d97fd8c9a6ffb9a"
+      },
+      {
+        "file": "parts/p042.geojson",
+        "units": 128,
+        "bytes": 994469,
+        "sha256": "78ac14dda0199766394f1ca8286fafcba7df9dc9dca7e14120776ec5f6fa60a3"
+      },
+      {
+        "file": "parts/p043.geojson",
+        "units": 77,
+        "bytes": 986874,
+        "sha256": "84acfbad1ce360e48b9877e18dc1e438cf0abdadda86dea431d7e0bc960cc953"
+      },
+      {
+        "file": "parts/p044.geojson",
+        "units": 68,
+        "bytes": 999834,
+        "sha256": "78bfc421c786b63ab472697b63fc3e75566a928f2628d49a4158c8719189cea8"
+      },
+      {
+        "file": "parts/p045.geojson",
+        "units": 77,
+        "bytes": 980708,
+        "sha256": "637e57121413f330f0395abbecc5e02d54808e097b1955c4e51a68c252e4aefb"
+      },
+      {
+        "file": "parts/p046.geojson",
+        "units": 61,
+        "bytes": 998996,
+        "sha256": "f67d539a29f0b3065588488f016bf1273b5649d74ea0768da197cf9eaf1aee54"
+      },
+      {
+        "file": "parts/p047.geojson",
+        "units": 49,
+        "bytes": 998158,
+        "sha256": "24932133598aefb310615977cfc913a1ad1eaf25d4160f422b1285d15c87418a"
+      },
+      {
+        "file": "parts/p048.geojson",
+        "units": 46,
+        "bytes": 959573,
+        "sha256": "279e5eed5cbe3207ee243d64e96c3dc1d7bcd71836f1dfeb3a2a862aa85bfe2c"
+      },
+      {
+        "file": "parts/p049.geojson",
+        "units": 53,
+        "bytes": 999755,
+        "sha256": "1c3bc0954d1acad419c84506226e638d055083f0d064c923816fb4788f3df4c1"
+      },
+      {
+        "file": "parts/p050.geojson",
+        "units": 93,
+        "bytes": 985959,
+        "sha256": "d324af349bc96314ebe1ba8acc1f1bd7e58092ac844d95a02aa308244ab01077"
+      },
+      {
+        "file": "parts/p051.geojson",
+        "units": 60,
+        "bytes": 999387,
+        "sha256": "d3148a20d0d9c345e2cfb705b482847963594728eb80a8e1ef64857930b14fe4"
+      },
+      {
+        "file": "parts/p052.geojson",
+        "units": 45,
+        "bytes": 995645,
+        "sha256": "6f40c5c43806ea3521b8a9f0266fda046b5bc6c1633cb1604bcb5237cf9b6a19"
+      },
+      {
+        "file": "parts/p053.geojson",
+        "units": 101,
+        "bytes": 997417,
+        "sha256": "57b68f5444adf424fc006bf3ba5474d4f5d398328ba64c4bc78080a3bad37a7c"
+      },
+      {
+        "file": "parts/p054.geojson",
+        "units": 96,
+        "bytes": 995156,
+        "sha256": "0912eec59587a340f4d6c0986c853c8aad39d2a3eb8bc8ab74d1e5eb4a18d588"
+      },
+      {
+        "file": "parts/p055.geojson",
+        "units": 118,
+        "bytes": 994949,
+        "sha256": "71a454ec93264fdd26ea43cddd101f3f6b51b22410a20a58e1c8eb4bbd190932"
+      },
+      {
+        "file": "parts/p056.geojson",
+        "units": 112,
+        "bytes": 999751,
+        "sha256": "0a5a2128fc622a6a2d62de3861089c89072c8587c31e307f97334aa83467f338"
+      },
+      {
+        "file": "parts/p057.geojson",
+        "units": 106,
+        "bytes": 985978,
+        "sha256": "184cb3f9a5ef52e8775ddfe3f984734030fb22cd7581e8662bb4a5fc11f927c8"
+      },
+      {
+        "file": "parts/p058.geojson",
+        "units": 116,
+        "bytes": 991648,
+        "sha256": "2130246947238d651c279fbec631956c7a3934550d4de35ddb1e6ae0bd2b3f8a"
+      },
+      {
+        "file": "parts/p059.geojson",
+        "units": 108,
+        "bytes": 990413,
+        "sha256": "dffd9a090eba22afa97ddb9f86d450141b5a742fc5fbfe2fb857688a8a706a3a"
+      },
+      {
+        "file": "parts/p060.geojson",
+        "units": 114,
+        "bytes": 984405,
+        "sha256": "f1bb5c3a775c99f431a602c80f1c9a0db604431222d8eccc31abd9d188a91ff6"
+      },
+      {
+        "file": "parts/p061.geojson",
+        "units": 87,
+        "bytes": 990449,
+        "sha256": "8f296291c39138d289102b556501b169c676ea2c4eca53ba2dcf6538194241b9"
+      },
+      {
+        "file": "parts/p062.geojson",
+        "units": 106,
+        "bytes": 994423,
+        "sha256": "a035c3a3592238cb40148e6aa3101a97eb3637ce39c0ab046d5573898b18ff15"
+      },
+      {
+        "file": "parts/p063.geojson",
+        "units": 112,
+        "bytes": 998514,
+        "sha256": "33d4a412dd45a814da59aca18538413b8d73af6e04f5cc7edada74064e6ff0d4"
+      },
+      {
+        "file": "parts/p064.geojson",
+        "units": 93,
+        "bytes": 992620,
+        "sha256": "7ed71ae1e41cc7ca6af86894bdc04536d36a9760967326882975916c786d9aa9"
+      },
+      {
+        "file": "parts/p065.geojson",
+        "units": 89,
+        "bytes": 989376,
+        "sha256": "02c309bb1337bda5b6c06ecf9836157bd6d57255a50f2b9d051871189acd9dbb"
+      },
+      {
+        "file": "parts/p066.geojson",
+        "units": 63,
+        "bytes": 991571,
+        "sha256": "d1ca54bb4dad58f410f6e196cd2a92dbc97c30c4e450ab66ba5c88393a39c951"
+      },
+      {
+        "file": "parts/p067.geojson",
+        "units": 104,
+        "bytes": 987413,
+        "sha256": "7cce506bc4438c5f92aff27700aab3da0209ac3639d87313c557c217de0601f4"
+      },
+      {
+        "file": "parts/p068.geojson",
+        "units": 75,
+        "bytes": 995571,
+        "sha256": "6a75cc1ca7ef2b3022ff59be2b7201b45260dbff8f215f30d2cda9deed2cb2e6"
+      },
+      {
+        "file": "parts/p069.geojson",
+        "units": 121,
+        "bytes": 843672,
+        "sha256": "eac1be4699badf6263d4fd2d40163fd57f0125ba9eea8cd7ffb963b901fd8d1a"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 5570,
+    "admUnitCount stated": 5570,
+    "match": true,
+    "units in the parts": 5570
+  },
+  "reviewed": {
+    "last": "2026-11-20",
+    "next_due": "2027-05-21"
+  }
+}

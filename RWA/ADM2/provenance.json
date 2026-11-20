@@ -1,0 +1,81 @@
+{
+  "boundaryID": "RWA-ADM2-39286606",
+  "iso3": "RWA",
+  "level": "ADM2",
+  "name": "Rwanda",
+  "canonical": "Unknown",
+  "yearRepresented": "2012",
+  "licence": {
+    "stated": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "source": "www.statistics.gov.rw/terms-use",
+    "shareAlike": false
+  },
+  "drawnBy": "Open Data Rwanda",
+  "drawnByURL": "geodata-nisr.opendata.arcgis.com/datasets/c0a3d1deab694f7998bc4b966be12cbb_0",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 12, 2023",
+    "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/RWA/ADM2/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/RWA/ADM2/geoBoundaries-RWA-ADM2.geojson",
+    "documentedURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/RWA/ADM2/geoBoundaries-RWA-ADM2.geojson",
+    "bytes": 6322416,
+    "sha256": "efe97dd43536b7de34a9b07bf0408a766f2020ac54765b1e1f9da3631b941299",
+    "retrieved": "2026-11-20"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 6,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 5,
+        "bytes": 968244,
+        "sha256": "8df10749293b6aed2b28c97aae1e748c8721294bf922b00425fd867e18e46f90"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 4,
+        "bytes": 818502,
+        "sha256": "554646a76672bb6053714e8e3beb673fe2923dec2e8f3e481078dce976aeafd0"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 6,
+        "bytes": 958985,
+        "sha256": "92a9f6a1d2825866ea847445e6aa3ce977f40d9288da015dda01a8a1eea51868"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 4,
+        "bytes": 879957,
+        "sha256": "8abdcb8c079894a89cd4f8e0a6e884102a5a38d5c474a413478d0eae9dea3432"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "units": 5,
+        "bytes": 991252,
+        "sha256": "fb80b183ca4441aab706100e39835f9719c460b177a39821df595a684eb60db6"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "units": 6,
+        "bytes": 881925,
+        "sha256": "e7e96814eba32ad4e71b3c1afc7a18d9d800a151207282b2dfab5602f03bc189"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 30,
+    "admUnitCount stated": 30,
+    "match": true,
+    "units in the parts": 30
+  },
+  "reviewed": {
+    "last": "2026-11-20",
+    "next_due": "2027-05-21"
+  }
+}

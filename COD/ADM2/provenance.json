@@ -1,0 +1,81 @@
+{
+  "boundaryID": "COD-ADM2-63176286",
+  "iso3": "COD",
+  "level": "ADM2",
+  "name": "Democratic Republic of the Congo",
+  "canonical": "territory, city",
+  "yearRepresented": "2019",
+  "licence": {
+    "stated": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "source": "data.humdata.org/dataset/drc-administrative-boundaries-levels-0-2",
+    "shareAlike": false
+  },
+  "drawnBy": "Referenciel Géographique Commun, OCHA DR Congo",
+  "drawnByURL": "data.humdata.org/dataset/drc-administrative-boundaries-levels-0-2",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 12, 2023",
+    "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/COD/ADM2/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/COD/ADM2/geoBoundaries-COD-ADM2.geojson",
+    "documentedURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/COD/ADM2/geoBoundaries-COD-ADM2.geojson",
+    "bytes": 6386010,
+    "sha256": "7e6a8509a3b40ad7256245f021cfa757a71582f1e0ec6ed8a30e48c6ab888a54",
+    "retrieved": "2026-11-20"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 6,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 30,
+        "bytes": 996566,
+        "sha256": "332026978dfffd9f32a8fd2dc171d7e262e410c47ba6c7112ac21b7501dcfc35"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 41,
+        "bytes": 997451,
+        "sha256": "be6c284376ca444050829c6bba36bd2eadc226cf01d4abb71feb4dc9396ddc40"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 32,
+        "bytes": 993028,
+        "sha256": "7dc9702a48398b0af51052ebe8837112842df18232b78ca5166160f4b79bd531"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 27,
+        "bytes": 899221,
+        "sha256": "da6de7d1838bac3dcdb1c9557262696a82368b2bdd2ba72a84e38471bbb48100"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "units": 25,
+        "bytes": 992725,
+        "sha256": "14c23e446f1db9ae1a24a3de22056cfc791ebb631e7e5d0d3a2f879ba040c72b"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "units": 34,
+        "bytes": 884060,
+        "sha256": "c00c8abfb77d02a772eeefdb1a603d398088c6d0a8874b566b3e278fc2a38c7e"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 189,
+    "admUnitCount stated": 189,
+    "match": true,
+    "units in the parts": 189
+  },
+  "reviewed": {
+    "last": "2026-11-20",
+    "next_due": "2027-05-21"
+  }
+}

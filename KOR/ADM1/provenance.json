@@ -1,0 +1,51 @@
+{
+  "boundaryID": "KOR-ADM1-68945753",
+  "iso3": "KOR",
+  "level": "ADM1",
+  "name": "Republic of Korea",
+  "canonical": "Province",
+  "yearRepresented": "2021",
+  "licence": {
+    "stated": "Public Domain",
+    "source": "www.naturalearthdata.com/about/terms-of-use/",
+    "shareAlike": false
+  },
+  "drawnBy": "Natural Earth",
+  "drawnByURL": "www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-details/",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 12, 2023",
+    "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/KOR/ADM1/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/KOR/ADM1/geoBoundaries-KOR-ADM1.geojson",
+    "documentedURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/KOR/ADM1/geoBoundaries-KOR-ADM1.geojson",
+    "bytes": 208196,
+    "sha256": "6683cd1ad991676d96493fd0aae068215426497ccf82c8b0eb5683cad341cddc",
+    "retrieved": "2026-11-20"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 1,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 17,
+        "bytes": 181231,
+        "sha256": "0e73ccddf602c5f2c03aec9b0bbc3ebf4b46491e7d29c10e181c8f4386747a94"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 17,
+    "admUnitCount stated": 17,
+    "match": true,
+    "units in the parts": 17
+  },
+  "reviewed": {
+    "last": "2026-11-20",
+    "next_due": "2027-05-21"
+  }
+}

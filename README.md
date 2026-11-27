@@ -1,7 +1,7 @@
 # Boundaries
 
 Administrative boundaries from [geoBoundaries](https://www.geoboundaries.org) (gbOpen), held so that
-[Fieldwork](https://github.com/digital-twin-ph/fieldwork) can list a country's units before any shapes are downloaded,
+[Fieldwork](https://github.com/fieldwork-app/fieldwork) can list a country's units before any shapes are downloaded,
 and then download only the shapes chosen.
 
 geoBoundaries publishes each level as one file: Brazil's 5,570 municipalities are 76 MB, which has to arrive before a

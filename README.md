@@ -66,6 +66,13 @@ countries and not for measuring a border. Each level's `sources.csv` gives every
 it, and its file's URL, size and sha256; `units.csv` adds the boundaryID, licence and who drew it to each row. Built with
 `python scripts/build_world.py <saved-copies folder>`, from geoBoundaries' release built 2 and 6 November 2026.
 
+**What the files say about themselves, found 2026-11-30.** Two countries' features carry a province's properties:
+India's (IND-ADM0-84047592, 3.27 million km², the whole country) is named *Puducherry* with shapeISO *IN-PY*, and
+Italy's (ITA-ADM0-42024856) *Nord-Ovest* with none. Seven carry no shapeISO: Tokelau, Saint Pierre and Miquelon, Nepal
+(named *NEPAL*), Slovenia, the Philippines (*The Philippines*), Antarctica and Myanmar. Kept as published. Each shapeID
+begins with its file's boundaryID number (84047592B… is IND-ADM0-84047592), and `units.csv` gives each row its file's
+boundaryID, so a country's code is read from its file.
+
 The countries' levels above are from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
 [wmgeolab/geoBoundaries](https://github.com/wmgeolab/geoBoundaries).
 

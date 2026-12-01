@@ -52,7 +52,21 @@ Started with the levels Fieldwork's worked examples use.
 | USA ADM1 | USA-ADM1-66186276 | 56 | 10 | Public Domain | Oswego, 1940 |
 | USA ADM2 | USA-ADM2-52423323 | 3,233 | 10 | Public Domain | Child asthma and ozone in New York City |
 
-All from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
+### The world's countries
+
+| Level | Countries | Parts | Licence | Used by |
+|---|---|---|---|---|
+| ALL ADM0 | 144 | 29 | each its own, none share-alike (CC BY, public domain, OGL and others) | Open-access epidemiology journals, 2026 |
+| ALL ADM0-share-alike | 89 | 23 | each its own, **ODbL 1.0 or CC BY-SA** (share-alike) | Open-access epidemiology journals, 2026 |
+
+geoBoundaries has no world file under one licence: each country's ADM0 carries its own. So the 233 countries are two
+levels, the share-alike ones apart, and a map of the world loads both. These are geoBoundaries' **simplified** files
+(`simplifiedGeometryGeoJSON`, 74.8 MB for all 233, against 401 MB for the full-detail composite), enough for a map of
+countries and not for measuring a border. Each level's `sources.csv` gives every country's boundaryID, licence, who drew
+it, and its file's URL, size and sha256; `units.csv` adds the boundaryID, licence and who drew it to each row. Built with
+`python scripts/build_world.py <saved-copies folder>`, from geoBoundaries' release built 2 and 6 November 2026.
+
+The countries' levels above are from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
 [wmgeolab/geoBoundaries](https://github.com/wmgeolab/geoBoundaries).
 
 ## Building a level

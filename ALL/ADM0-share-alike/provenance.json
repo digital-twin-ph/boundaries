@@ -1,0 +1,181 @@
+{
+  "level": "ALL/ADM0-share-alike",
+  "name": "Countries of the world, simplified",
+  "licence": {
+    "stated": "each country its own: see sources.csv",
+    "countries by licence": {
+      "Open Data Commons Open Database License 1.0": 78,
+      "Creative Commons Attribution-ShareAlike 2.0": 10,
+      "Creative Commons Attribution-ShareAlike 3.0 Unported": 1
+    },
+    "shareAlike": true
+  },
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/ALL/ADM0/",
+    "buildDates": [
+      "Nov 02, 2026",
+      "Nov 06, 2026"
+    ],
+    "geometry": "geoBoundaries' simplified file for each country (simplifiedGeometryGeoJSON), unchanged"
+  },
+  "source": {
+    "files": 89,
+    "bytes": 42306667,
+    "each": "sources.csv: URL, bytes, sha256 and date retrieved of each country's file"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the whole world, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 23,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 5,
+        "bytes": 278714,
+        "sha256": "b8425f92122983f086b9631c5583768da40d22be31ebb8e29a5fbcb3b30dace2"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 1,
+        "bytes": 11996368,
+        "sha256": "58fe1ce501c394b02e9268af2b22fa1d706861713139f9b7fa922a6019398b20"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 1,
+        "bytes": 4603191,
+        "sha256": "ad1a4dc72ff89da0902b4f19614400e2323944d13fc1a50ef330d218f523887f"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 6,
+        "bytes": 992215,
+        "sha256": "216aa366918154fd7ca05ea4e5b1a61462c6fe8c2fcc8698d31a0663f1a0eb26"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "units": 10,
+        "bytes": 999070,
+        "sha256": "2d24b4c04587d191722087593f68999ab90b63f985324909c3c1d437349c4296"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "units": 9,
+        "bytes": 956440,
+        "sha256": "b983d28db3fc3555715de58b4cbadc73815ed2240b3ec0e16e01da7aec7b77d7"
+      },
+      {
+        "file": "parts/p007.geojson",
+        "units": 9,
+        "bytes": 983201,
+        "sha256": "9bde547e58e767a2c75e0150d51ef853cf4f01be36c2016d4aa7426ff1e4f6cd"
+      },
+      {
+        "file": "parts/p008.geojson",
+        "units": 3,
+        "bytes": 817926,
+        "sha256": "ed622d2d17f512fd21dd545a386bd8ff8abb66b914dce862b8aa86449f79f840"
+      },
+      {
+        "file": "parts/p009.geojson",
+        "units": 6,
+        "bytes": 579070,
+        "sha256": "1ca4abb4b50cf26ef1039bbee1283e545d7b63dafa4ad1f929c4f6a45dcac5d0"
+      },
+      {
+        "file": "parts/p010.geojson",
+        "units": 8,
+        "bytes": 894959,
+        "sha256": "2f46235180482e9397930e0c1470cb60e5fca9ea3c29c03b1b9399253793ae82"
+      },
+      {
+        "file": "parts/p011.geojson",
+        "units": 1,
+        "bytes": 222816,
+        "sha256": "2339a1cbc3efecf22f245decba6ee956af84505a2f068c3fa37526078063e1d5"
+      },
+      {
+        "file": "parts/p012.geojson",
+        "units": 1,
+        "bytes": 977548,
+        "sha256": "daf78e6f147b2d440908dbdb6e425f285d4efbfb80f31facde29157ae9baae06"
+      },
+      {
+        "file": "parts/p013.geojson",
+        "units": 1,
+        "bytes": 2671223,
+        "sha256": "71bfd699d5ce216903782025be296bbae21485b8939aacdcb82bc752f7dbd17c"
+      },
+      {
+        "file": "parts/p014.geojson",
+        "units": 2,
+        "bytes": 463145,
+        "sha256": "bfc76bde3f690da6eb618823d5356abf74309d15c39256b49fbce896db340821"
+      },
+      {
+        "file": "parts/p015.geojson",
+        "units": 1,
+        "bytes": 1038219,
+        "sha256": "84ebbf1ede170627b1009637c85ac71c7d6157f9338afccbdb45bc9d11ae91aa"
+      },
+      {
+        "file": "parts/p016.geojson",
+        "units": 1,
+        "bytes": 181494,
+        "sha256": "7fa701cc32bbb15ae80a398ff40c36a39377b81e315350487b8ef3235920a536"
+      },
+      {
+        "file": "parts/p017.geojson",
+        "units": 2,
+        "bytes": 963192,
+        "sha256": "0daeb47027bd381f254988d4e2d2bd1f5497ab39d99d589574978d30133b1acc"
+      },
+      {
+        "file": "parts/p018.geojson",
+        "units": 3,
+        "bytes": 830352,
+        "sha256": "f51252fb6984812d5e22a18522e5e8db588ad91b6b3ca58a4fc865fcbf087869"
+      },
+      {
+        "file": "parts/p019.geojson",
+        "units": 1,
+        "bytes": 3549798,
+        "sha256": "44d237d94d72c0832e6b47e9e3606d9dcdffafb2e1afe3c3cc6d2eaa662cfb44"
+      },
+      {
+        "file": "parts/p020.geojson",
+        "units": 5,
+        "bytes": 903941,
+        "sha256": "1cd44dc7187a286dd3f025dc1376a4863f2d355d948309234e7b6ee9fe8871e5"
+      },
+      {
+        "file": "parts/p021.geojson",
+        "units": 4,
+        "bytes": 482665,
+        "sha256": "d69714b14ccb50cb531c6eb2041ca84463b3701a559bc6f94e6bfad46d2e8c5f"
+      },
+      {
+        "file": "parts/p022.geojson",
+        "units": 3,
+        "bytes": 940267,
+        "sha256": "42e4199273f166b8264f2aa83a3d3f55e5e54e969e7cbb06473d4f80346766fb"
+      },
+      {
+        "file": "parts/p023.geojson",
+        "units": 6,
+        "bytes": 559026,
+        "sha256": "73bb3a726275719a164bf699940b74a6f1eac6983045618a928913ff44c56590"
+      }
+    ]
+  },
+  "checked": {
+    "units in the files": 89,
+    "units in the parts": 89,
+    "one feature a file": true
+  },
+  "reviewed": {
+    "last": "2026-11-30",
+    "next_due": "2027-05-31"
+  }
+}

@@ -73,6 +73,25 @@ Italy's (ITA-ADM0-42024856) *Nord-Ovest* with none. Seven carry no shapeISO: Tok
 begins with its file's boundaryID number (84047592B… is IND-ADM0-84047592), and `units.csv` gives each row its file's
 boundaryID, so a country's code is read from its file.
 
+### The world's countries, for a world map: Natural Earth
+
+| Level | Countries | Parts | Licence | Used by |
+|---|---|---|---|---|
+| ALL ADM0-natural-earth-50m | 242 | 4 | public domain | Open-access epidemiology journals, 2026 |
+
+[Natural Earth](https://www.naturalearthdata.com/)'s countries at 1:50 million, release 5.1.2: 1,620 polygons and 99,613
+vertices, against 31,309 polygons and 1.75 million vertices in geoBoundaries' simplified files above. Drawn for maps of
+the world, with borders as they stand on the ground, as a cartographic choice. **For drawing, and for joining a table
+by country code, on a world map; never for measuring.** Fieldwork refuses these outlines to any step that measures or
+places points, and the geoBoundaries levels above stay for that.
+
+Not from geoBoundaries, so the rules above that name it do not apply as written: the features are Natural Earth's,
+unchanged; the level is pinned by the file's sha256, in `provenance.json`. A unit's name and code are Natural Earth's
+`NAME` and `ISO_A3_EH` (its `ISO_A3` is -99 for France and Norway); Kosovo, Northern Cyprus, Somaliland and the Siachen
+Glacier have no code there and none here. French Guiana, Réunion, Guadeloupe and Martinique are drawn within France and
+Gibraltar is not drawn, so a table naming them has no outline to join to. Built with
+`python scripts/build_natural_earth.py <ne_50m_admin_0_countries.geojson>`.
+
 The countries' levels above are from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
 [wmgeolab/geoBoundaries](https://github.com/wmgeolab/geoBoundaries).
 

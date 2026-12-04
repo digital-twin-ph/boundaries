@@ -1,0 +1,66 @@
+{
+  "level": "ALL/ADM0-natural-earth-50m",
+  "name": "The world's countries, for a world map",
+  "licence": {
+    "stated": "Public domain. Natural Earth states no restrictions on use.",
+    "shareAlike": false
+  },
+  "release": {
+    "service": "Natural Earth",
+    "version": "5.1.2",
+    "scale": "1:50m",
+    "geometry": "Natural Earth's features, unchanged"
+  },
+  "use": "Drawn, and joined to a table by country code, on a world map. Never measured from.",
+  "source": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_50m_admin_0_countries.geojson",
+    "bytes": 3083490,
+    "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
+    "retrieved": "2026-12-04"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the whole world, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 4,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 66,
+        "bytes": 997692,
+        "sha256": "ef64abd351ceee2a66c18f19181fa40f1e705ae06d995d5e0ac7aa14652c8074"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "units": 111,
+        "bytes": 984318,
+        "sha256": "86300fff10f5cb808dd46c2c3cb5482e2ae8592d8a77badd45383bec3c40351e"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "units": 64,
+        "bytes": 981249,
+        "sha256": "5c13cee0f3de811c6bfecd6fab6ebc9d95a15bbc64fd34c85dc94587408da304"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "units": 1,
+        "bytes": 120446,
+        "sha256": "e49190150ef90963e29fa653794fe6b4e837b819c14c1be05a750fd4ecec1a94"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 242,
+    "units in the parts": 242,
+    "ADM0_A3 unique": true,
+    "units with no code": [
+      "Kosovo",
+      "N. Cyprus",
+      "Siachen Glacier",
+      "Somaliland"
+    ]
+  },
+  "reviewed": {
+    "last": "2026-12-04",
+    "next_due": "2027-06-04"
+  }
+}

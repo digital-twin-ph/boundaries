@@ -77,7 +77,7 @@ boundaryID, so a country's code is read from its file.
 
 | Level | Countries | Parts | Licence | Used by |
 |---|---|---|---|---|
-| ALL ADM0-natural-earth-50m | 242 | 4 | public domain | Open-access epidemiology journals, 2026 |
+| ALL ADM0-natural-earth-50m | 248 | 4 | public domain, but Gibraltar CC BY 4.0 | Open-access epidemiology journals, 2026 |
 
 [Natural Earth](https://www.naturalearthdata.com/)'s countries at 1:50 million, release 5.1.2: 1,620 polygons and 99,613
 vertices, against 31,309 polygons and 1.75 million vertices in geoBoundaries' simplified files above. Drawn for maps of
@@ -86,10 +86,16 @@ by country code, on a world map; never for measuring.** Fieldwork refuses these 
 places points, and the geoBoundaries levels above stay for that.
 
 Not from geoBoundaries, so the rules above that name it do not apply as written: the features are Natural Earth's,
-unchanged; the level is pinned by the file's sha256, in `provenance.json`. A unit's name and code are Natural Earth's
-`NAME` and `ISO_A3_EH` (its `ISO_A3` is -99 for France and Norway); Kosovo, Northern Cyprus, Somaliland and the Siachen
-Glacier have no code there and none here. French Guiana, Réunion, Guadeloupe and Martinique are drawn within France and
-Gibraltar is not drawn, so a table naming them has no outline to join to. Built with
+unchanged but for three changes, made so that every country a table names has an outline to join to (the practitioner,
+2026-12-04); the level is pinned by the file's sha256, in `provenance.json`, which lists each change. A unit's name and
+code are Natural Earth's `NAME` and `ISO_A3_EH` (its `ISO_A3` is -99 for France and Norway).
+
+- French Guiana, Guadeloupe, Martinique, Mayotte and Réunion, which Natural Earth draws as pieces of France, are units
+  of their own: the same pieces, moved and not redrawn.
+- Gibraltar, which Natural Earth does not draw at 1:50m, is geoBoundaries' outline from ALL ADM0 above, CC BY 4.0.
+- Kosovo, with no code in Natural Earth, has XKX, the code geoBoundaries gives it, in `level.json`'s `codes`.
+
+Northern Cyprus, Somaliland and the Siachen Glacier have no code there and none here. Built with
 `python scripts/build_natural_earth.py <ne_50m_admin_0_countries.geojson>`.
 
 The countries' levels above are from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of

@@ -2,14 +2,43 @@
   "level": "ALL/ADM0-natural-earth-50m",
   "name": "The world's countries, for a world map",
   "licence": {
-    "stated": "Public domain. Natural Earth states no restrictions on use.",
-    "shareAlike": false
+    "stated": "Public domain (Natural Earth), but Gibraltar, from geoBoundaries under CC BY 4.0: credit geoBoundaries and the source it names. See provenance.json.",
+    "shareAlike": false,
+    "units by licence": {
+      "Public domain. Natural Earth states no restrictions on use.": 247,
+      "Creative Commons Attribution 4.0 International (CC BY 4.0)": 1
+    }
   },
   "release": {
     "service": "Natural Earth",
     "version": "5.1.2",
     "scale": "1:50m",
-    "geometry": "Natural Earth's features, unchanged"
+    "geometry": "Natural Earth's features, unchanged, but for the changes below"
+  },
+  "changes": {
+    "decided": "The practitioner, 2026-12-04: Natural Earth with changes, so that every country an author's institution names has a unit to join to.",
+    "split from France": {
+      "GUF": "1 piece of FRA, wholly inside [-55, 1, -51, 6] (west, south, east, north), moved and not redrawn",
+      "GLP": "3 pieces of FRA, wholly inside [-62, 15.8, -61, 16.6] (west, south, east, north), moved and not redrawn",
+      "MTQ": "1 piece of FRA, wholly inside [-61.3, 14.3, -60.7, 15] (west, south, east, north), moved and not redrawn",
+      "REU": "1 piece of FRA, wholly inside [55, -21.5, 56, -20.8] (west, south, east, north), moved and not redrawn",
+      "MYT": "1 piece of FRA, wholly inside [45, -13.1, 45.3, -12.6] (west, south, east, north), moved and not redrawn"
+    },
+    "borrowed": {
+      "GIB": {
+        "level": "ALL/ADM0",
+        "boundaryID": "GIB-ADM0-6346334",
+        "licence": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+        "licenceSource": "https://sentinel.esa.int/documents/247904/690755/Sentinel_Data_Legal_Notice",
+        "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/GIB/ADM0/geoBoundaries-GIB-ADM0_simplified.geojson",
+        "sha256": "762545824e6987ddd6f1708018c5bd0ff7e0fea57e6de5abddc1fdead0c7ee8a",
+        "part": "p009.geojson",
+        "scale": "geoBoundaries' simplified outline, finer than 1:50m"
+      }
+    },
+    "codes": {
+      "KOS": "XKX, the code geoBoundaries gives it; Natural Earth gives none"
+    }
   },
   "use": "Drawn, and joined to a table by country code, on a world map. Never measured from.",
   "source": {
@@ -24,21 +53,21 @@
     "files": [
       {
         "file": "parts/p001.geojson",
-        "units": 66,
-        "bytes": 997692,
-        "sha256": "ef64abd351ceee2a66c18f19181fa40f1e705ae06d995d5e0ac7aa14652c8074"
+        "units": 68,
+        "bytes": 994695,
+        "sha256": "4a461ded6a6c8c24774091a7fd264774d6ca103517b313b2f9761f1ec430c57e"
       },
       {
         "file": "parts/p002.geojson",
-        "units": 111,
-        "bytes": 984318,
-        "sha256": "86300fff10f5cb808dd46c2c3cb5482e2ae8592d8a77badd45383bec3c40351e"
+        "units": 113,
+        "bytes": 988904,
+        "sha256": "09e329a468f2afdb2491a73cf7f57a6cbe12da31ff1b5d5c8aca1abf0f677117"
       },
       {
         "file": "parts/p003.geojson",
-        "units": 64,
-        "bytes": 981249,
-        "sha256": "5c13cee0f3de811c6bfecd6fab6ebc9d95a15bbc64fd34c85dc94587408da304"
+        "units": 66,
+        "bytes": 982237,
+        "sha256": "2e9b2e6228d4ae997df9e98f4f6dbce552ec5ae67bab6ee5ad16cec27467b426"
       },
       {
         "file": "parts/p004.geojson",
@@ -50,10 +79,11 @@
   },
   "checked": {
     "units in the file": 242,
-    "units in the parts": 242,
+    "units split off": 5,
+    "units borrowed": 1,
+    "units in the parts": 248,
     "ADM0_A3 unique": true,
     "units with no code": [
-      "Kosovo",
       "N. Cyprus",
       "Siachen Glacier",
       "Somaliland"

@@ -33,11 +33,14 @@ GGY,Guernsey,GGY,p001.geojson,-2.58675,49.45957,-2.64614,49.42871,-2.51231,49.50
 JEY,Jersey,JEY,p001.geojson,-2.12254,49.20933,-2.23584,49.16982,-2.00991,49.26636,126.739,9,3497,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 ESP,Spain,ESP,p001.geojson,-3.48715,39.90652,-18.16055,27.64639,4.32207,43.76455,506723.318,538,15002,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 PRT,Portugal,PRT,p001.geojson,-8.30439,39.59365,-31.28296,32.64829,-6.21250,42.13740,90846.576,265,9270,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+GIB,Gibraltar,GIB,p001.geojson,-5.34780,36.12973,-5.36576,36.10888,-5.33774,36.15345,6.249,42,1810,ALL/ADM0-natural-earth-50m,Creative Commons Attribution 4.0 International (CC BY 4.0),geoBoundaries
 MAR,Morocco,MAR,p001.geojson,-9.91502,28.65508,-17.00308,21.42070,-1.06553,35.92988,581747.777,368,11467,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 SAH,W. Sahara,ESH,p001.geojson,-12.58595,24.23140,-17.09878,20.80615,-8.68213,27.65645,90592.444,229,8896,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 BHS,Bahamas,BHS,p001.geojson,-78.37623,26.64827,-78.98565,20.93740,-72.74727,26.94009,12639.422,268,9586,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 BMU,Bermuda,BMU,p001.geojson,-64.71481,32.34482,-64.86284,32.25962,-64.66831,32.38691,65.939,8,3572,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+GLP,Guadeloupe,GLP,p001.geojson,-61.67065,16.14460,-61.79409,15.88603,-61.17261,16.50664,1540.332,35,964,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 DMA,Dominica,DMA,p001.geojson,-61.35737,15.46250,-61.48115,15.22729,-61.25107,15.63311,695.381,10,3628,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+MTQ,Martinique,MTQ,p001.geojson,-61.01492,14.64846,-61.21973,14.42627,-60.82627,14.87529,1062.799,22,649,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 GRD,Grenada,GRD,p001.geojson,-61.67428,12.14680,-61.78218,12.00845,-61.60703,12.23701,284.912,9,3524,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 VCT,St. Vin. and Gren.,VCT,p001.geojson,-61.20106,13.24863,-61.35352,12.69473,-61.12402,13.35874,309.913,49,5388,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 BRB,Barbados,BRB,p001.geojson,-59.55058,13.17480,-59.64668,13.06221,-59.42764,13.31768,387.837,9,3575,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
@@ -64,13 +67,14 @@ NIC,Nicaragua,NIC,p001.geojson,-85.54351,12.83057,-87.67017,10.73535,-83.15752,1
 SLV,El Salvador,SLV,p001.geojson,-88.91242,13.79785,-90.10591,13.16401,-87.71533,14.43110,20315.273,74,5193,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 ABW,Aruba,ABW,p001.geojson,-69.98869,12.52373,-70.06611,12.42300,-69.89570,12.61411,154.666,10,3459,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 CUW,Curaçao,CUW,p001.geojson,-68.98460,12.19495,-69.15889,12.04546,-68.75107,12.38027,428.018,10,3597,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
-CRI,Costa Rica,CRI,p001.geojson,-83.65524,9.63337,-85.90801,8.07065,-82.56357,11.18945,51303.363,133,6424,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+CRI,Costa Rica,CRI,p002.geojson,-83.65524,9.63337,-85.90801,8.07065,-82.56357,11.18945,51303.363,133,6424,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 PAN,Panama,PAN,p002.geojson,-81.48037,8.41113,-83.02734,7.22007,-77.19600,9.59785,73934.837,246,8650,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 COL,Colombia,COL,p002.geojson,-72.58701,4.10874,-79.02544,-4.23594,-66.87602,12.43437,1134460.650,623,17168,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 GUY,Guyana,GUY,p002.geojson,-58.96067,4.85051,-61.39082,1.20122,-56.48281,8.54932,211022.969,287,9508,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 VEN,Venezuela,VEN,p002.geojson,-65.41256,6.41582,-73.36621,0.68799,-59.82891,12.17788,910445.538,567,15986,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 TTO,Trinidad and Tobago,TTO,p002.geojson,-61.25254,10.43433,-61.90610,10.06465,-60.52549,11.32539,5081.772,38,4721,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 SUR,Suriname,SUR,p002.geojson,-56.13795,3.95151,-58.05449,1.84224,-53.99048,5.99346,144934.632,184,7335,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+GUF,French Guiana,GUF,p002.geojson,-53.03959,3.96130,-54.61626,2.12105,-51.65254,5.78223,83374.782,127,2919,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 CPV,Cabo Verde,CPV,p002.geojson,-25.17380,17.05852,-25.34155,14.81821,-22.68189,17.19365,3572.699,87,5523,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 GNB,Guinea-Bissau,GNB,p002.geojson,-14.60890,11.80249,-16.71182,10.94014,-13.67353,12.67993,31931.418,155,7108,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 GMB,Gambia,GMB,p002.geojson,-14.35995,13.44177,-16.82481,13.06416,-13.82671,13.81211,10274.908,73,4966,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
@@ -144,7 +148,7 @@ VAT,Vatican,VAT,p002.geojson,12.43387,41.90310,12.42754,41.89756,12.43916,41.906
 ALB,Albania,ALB,p002.geojson,20.00418,41.18210,19.28066,39.65352,21.03105,42.64795,28372.564,113,5811,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 MKD,North Macedonia,MKD,p002.geojson,21.73322,41.59019,20.44863,40.84990,23.00566,42.35815,25400.447,81,5472,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 MNE,Montenegro,MNE,p002.geojson,19.28241,42.70894,18.43633,41.86909,20.34766,43.54233,13689.700,92,5460,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
-KOS,Kosovo,,p002.geojson,20.89671,42.57627,20.02949,41.85381,21.75293,43.26108,10929.601,72,5312,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+KOS,Kosovo,XKX,p002.geojson,20.89671,42.57627,20.02949,41.85381,21.75293,43.26108,10929.601,72,5312,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 SRB,Serbia,SRB,p002.geojson,21.00490,44.20715,18.83906,42.24214,22.97686,46.16919,77647.940,267,9142,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 BIH,Bosnia and Herz.,BIH,p002.geojson,17.92206,43.92825,15.73662,42.55972,19.58379,45.27656,51789.402,146,7120,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 HRV,Croatia,HRV,p002.geojson,15.33992,44.73621,13.51719,42.43291,19.40098,46.53462,54540.729,374,11556,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
@@ -152,7 +156,7 @@ ITA,Italy,ITA,p002.geojson,12.67004,42.52080,6.62773,36.68784,18.48584,47.08213,
 SMR,San Marino,SMR,p002.geojson,12.45739,43.94377,12.39687,43.89409,12.51465,43.98975,68.394,7,3604,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 MCO,Monaco,MCO,p002.geojson,7.40919,43.75183,7.37773,43.73174,7.43867,43.77090,12.438,7,3430,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 AND,Andorra,AND,p002.geojson,1.57208,42.53960,1.41484,42.43447,1.74023,42.64272,442.554,19,3709,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
-FRA,France,FRA,p002.geojson,2.19447,46.72012,-61.79409,-21.36904,55.83906,51.09712,636064.020,817,20820,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+FRA,France,FRA,p002.geojson,2.19447,46.72012,-4.76250,41.38491,9.55645,51.09712,547132.899,603,16059,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 LIE,Liechtenstein,LIE,p002.geojson,9.52569,47.16528,9.47949,47.05737,9.61055,47.27075,138.345,15,3891,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 CHE,Switzerland,CHE,p002.geojson,8.42342,46.79385,5.97002,45.83003,10.45459,47.77564,41316.268,187,7313,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 LUX,Luxembourg,LUX,p002.geojson,6.08125,49.80681,5.72500,49.44546,6.49375,50.16719,2620.659,46,4407,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
@@ -219,7 +223,9 @@ TLS,Timor-Leste,TLS,p003.geojson,125.69663,-8.92759,124.03633,-9.51191,127.29609
 IOA,Indian Ocean Ter.,AUS,p003.geojson,105.65385,-10.50273,96.82588,-12.19980,105.72539,-10.43066,143.119,35,5316,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 IOT,Br. Indian Ocean Ter.,IOT,p003.geojson,72.41478,-7.32207,72.34971,-7.43535,72.49854,-7.22041,131.845,17,4790,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 MUS,Mauritius,MUS,p003.geojson,57.58031,-20.27778,57.31768,-20.51318,57.79199,-19.98994,1873.863,19,3815,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+REU,Réunion,REU,p003.geojson,55.52861,-21.09849,55.23281,-21.36904,55.83906,-20.86514,2542.288,15,490,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 MDG,Madagascar,MDG,p003.geojson,46.71493,-18.82773,43.25713,-25.57051,50.48271,-12.07959,592828.713,266,9509,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
+MYT,Mayotte,MYT,p003.geojson,45.15039,-12.80522,45.04258,-12.98496,45.22315,-12.65303,410.920,15,494,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 SYC,Seychelles,SYC,p003.geojson,55.48731,-4.67168,55.38340,-4.78555,55.54297,-4.55879,173.631,8,3606,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 TZA,Tanzania,TZA,p003.geojson,34.23626,-6.36284,29.32344,-11.71621,40.46357,-0.99492,941735.016,376,11683,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth
 BDI,Burundi,BDI,p003.geojson,29.91437,-3.37754,29.01416,-4.45586,30.81143,-2.31299,27087.035,78,5013,ALL/ADM0-natural-earth-50m,Public domain. Natural Earth states no restrictions on use.,Natural Earth

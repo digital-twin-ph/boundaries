@@ -9,13 +9,16 @@
  "sha256": "3e458fc036ad0a66411f2c1e6cac49c5d7bfb81cb1123bc513b22511a2b7fdeb",
  "retrieved": "2026-12-04",
  "name": "The world's countries, for a world map",
- "units": 242,
- "licence": "Public domain. Natural Earth states no restrictions on use.",
+ "units": 248,
+ "licence": "Public domain (Natural Earth), but Gibraltar, from geoBoundaries under CC BY 4.0: credit geoBoundaries and the source it names. See provenance.json.",
  "fields": {
   "id": "ADM0_A3",
   "name": "NAME",
   "code": "ISO_A3_EH",
   "noCode": "-99"
+ },
+ "codes": {
+  "KOS": "XKX"
  },
  "use": "Drawn, and joined to a table by country code, on a world map. Never measured from."
 }

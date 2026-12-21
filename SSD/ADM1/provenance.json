@@ -1,0 +1,51 @@
+{
+  "boundaryID": "SSD-ADM1-48771326",
+  "iso3": "SSD",
+  "level": "ADM1",
+  "name": "South Sudan",
+  "canonical": "states",
+  "yearRepresented": "2020",
+  "licence": {
+    "stated": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "source": "https://data.humdata.org/dataset/south-sudan-administrative-boundaries",
+    "shareAlike": false
+  },
+  "drawnBy": "South Sudan Information Management Working Group (IMWG), National Bureau of Statistics (NBS), and OCHA, OCHA South Sudan",
+  "drawnByURL": "https://data.humdata.org/dataset/south-sudan-administrative-boundaries",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Nov 02, 2026",
+    "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/SSD/ADM1/"
+  },
+  "source": {
+    "url": "https://media.githubusercontent.com/media/wmgeolab/geoBoundaries/9469f09/releaseData/gbOpen/SSD/ADM1/geoBoundaries-SSD-ADM1.geojson",
+    "documentedURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SSD/ADM1/geoBoundaries-SSD-ADM1.geojson",
+    "bytes": 395578,
+    "sha256": "87ff5de6d4b55f15e98eceff8f32b0564de19663c5b96d975661494aae5be83c",
+    "retrieved": "2026-12-21"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 1,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 10,
+        "bytes": 354746,
+        "sha256": "60b3f0de755c3d8ca098879aebdca92188e3f95026cc492b2aaad008aa8cafa3"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 10,
+    "admUnitCount stated": 10,
+    "match": true,
+    "units in the parts": 10
+  },
+  "reviewed": {
+    "last": "2026-12-20",
+    "next_due": "2027-06-20"
+  }
+}

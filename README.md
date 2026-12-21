@@ -49,6 +49,7 @@ Started with the levels Fieldwork's worked examples use.
 | RWA ADM1 | RWA-ADM1-91480417 | 5 | 3 | CC BY 4.0 | |
 | RWA ADM2 | RWA-ADM2-39286606 | 30 | 6 | CC BY 4.0 | Population models beside a census |
 | SLE ADM0 | SLE-ADM0-89611731 | 1 | 1 | CC BY 4.0 | Measles in Sierra Leone, 2019 |
+| SSD ADM1 | SSD-ADM1-48771326 | 10 | 1 | CC BY 3.0 IGO | Ebola in the DR Congo: health facilities near the South Sudan border |
 | USA ADM1 | USA-ADM1-66186276 | 56 | 10 | Public Domain | Oswego, 1940 |
 | USA ADM2 | USA-ADM2-52423323 | 3,233 | 10 | Public Domain | Child asthma and ozone in New York City |
 
@@ -97,6 +98,10 @@ code are Natural Earth's `NAME` and `ISO_A3_EH` (its `ISO_A3` is -99 for France 
 
 Northern Cyprus, Somaliland and the Siachen Glacier have no code there and none here. Built with
 `python scripts/build_natural_earth.py <ne_50m_admin_0_countries.geojson>`.
+
+South Sudan's ADM1, added 2026-12-21, is the file at the same commit `9469f09`. Its description was read that day,
+when geoBoundaries' current release was built on 2 November 2026, so its `provenance.json` gives that build date; the
+boundaryID and the source's update date (19 January 2023) are the same in both.
 
 The countries' levels above are from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
 [wmgeolab/geoBoundaries](https://github.com/wmgeolab/geoBoundaries).

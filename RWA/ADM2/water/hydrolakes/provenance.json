@@ -1,0 +1,33 @@
+{
+  "level": "RWA-ADM2-39286606",
+  "source": {
+    "name": "HydroLAKES",
+    "version": "1.0",
+    "publisher": "HydroSHEDS (WWF and McGill University)",
+    "citation": "Messager, M.L., Lehner, B., Grill, G., Nedeva, I., Schmitt, O. (2016): Estimating the volume and age of water stored in global lakes using a geo-statistical approach. Nature Communications 7: 13603. https://doi.org/10.1038/ncomms13603",
+    "url": "https://data.hydrosheds.org/file/hydrolakes/HydroLAKES_polys_v10_shp.zip",
+    "bytes": 820295132,
+    "sha256": "9ef63498569dd7ccd0b8d8852da026e009a75f42d293f00e483f3b9fcfe8e1f9",
+    "retrieved": "2026-12-20",
+    "layer": "HydroLAKES_polys_v10_shp/HydroLAKES_polys_v10.shp"
+  },
+  "licence": {
+    "stated": "Creative Commons Attribution 4.0 International (CC BY 4.0)",
+    "source": "HydroLAKES_TechDoc_v10.pdf, section 4.1, in the zip",
+    "shareAlike": false,
+    "request": "The authors ask users to refrain from redistributing the data in whole in its original format on other websites without their written permission. Held here: the lakes in a country's held levels, as GeoJSON; never the whole database or its shapefile."
+  },
+  "minimum": "HydroLAKES maps lakes and reservoirs of 10 ha (0.1 km²) and more; smaller water is not in it.",
+  "lakesHeldIn": "RWA/water/hydrolakes/parts/, the part named in lakes.csv",
+  "assignment": "A lake is in a unit where their polygons intersect with an area above zero. lake_km2 is the geodesic area (WGS84) of each lake's intersection with the unit, summed. Lake_area in lakes.csv is HydroLAKES' own figure for the whole lake.",
+  "counts": {
+    "units": 30,
+    "unitsWithLakes": 19,
+    "lakes": 66,
+    "lakesInBox": 111
+  },
+  "reviewed": {
+    "last": "2026-12-20",
+    "next_due": "2027-06-20"
+  }
+}

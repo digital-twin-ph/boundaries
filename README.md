@@ -101,6 +101,48 @@ Northern Cyprus, Somaliland and the Siachen Glacier have no code there and none 
 The countries' levels above are from geoBoundaries' release built 12 December 2023, files at commit `9469f09` of
 [wmgeolab/geoBoundaries](https://github.com/wmgeolab/geoBoundaries).
 
+## Water inside the levels: HydroLAKES
+
+So that Fieldwork can keep moved points out of lakes, and say how much of a unit is water, each held level has the
+lakes inside its units from [HydroLAKES](https://www.hydrosheds.org/products/hydrolakes) 1.0 (Messager et al. 2016,
+https://doi.org/10.1038/ncomms13603). HydroLAKES maps lakes and reservoirs of 10 ha (0.1 km²) and more; smaller
+water, and rivers, are not in it.
+
+```
+<ISO3>/water/hydrolakes/
+  parts/pNNN.geojson  every lake inside a unit of any of the country's held levels, once, as published
+  provenance.json     the source file's URL, size and sha256, the licence, the parts' rule and the review dates
+<ISO3>/<ADM>/water/hydrolakes/
+  units.csv           one row per unit: shapeID, name, lakes, lake area in km², unit area in km², lake share
+  lakes.csv           one row per lake: Hylak_id, name, type, area, the part holding it, and the km² in each unit
+  provenance.json     the level's boundaryID and the counts
+```
+
+- **As published.** A lake is HydroLAKES' feature, its attributes and coordinates unchanged. A lake across a border is
+  held whole (Lake Kivu is 2,400.88 km², about 995 km² of it in Rwanda); `lakes.csv` gives the km² in each unit.
+- **The licence.** CC BY 4.0 (HydroLAKES technical documentation, section 4.1). The authors ask that the data not be
+  redistributed in whole in its original format on other websites without their written permission: held here are
+  only the lakes inside the held levels, as GeoJSON, never the whole database or its shapefile.
+- **Countries held**, so far:
+
+| Country | Levels | Lakes | Parts | Size |
+|---|---|---|---|---|
+| BRA | ADM1, ADM2 | 21,209 | 45 | 43 MB |
+| COD | ADM1, ADM2 | 944 | 3 | 2.5 MB |
+| KOR | ADM1 | 630 | 2 | 1.0 MB |
+| RWA | ADM1, ADM2 | 66 | 1 | 0.5 MB |
+| SLE | ADM0 | 58 | 1 | 0.1 MB |
+
+  The USA's levels have no water here yet: their 104,488 lakes would be about 196 MB, and North America is left for
+  now.
+
+```
+python scripts/build_water.py <HydroLAKES_polys_v10_shp.zip> RWA/ADM1 RWA/ADM2
+```
+
+The build reads the zip as downloaded and refuses one whose sha256 differs from the one it names. It needs
+`geopandas`, `pyogrio`, `shapely` and `pyproj`.
+
 ## Building a level
 
 ```

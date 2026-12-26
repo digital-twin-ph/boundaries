@@ -148,6 +148,48 @@ python scripts/build_water.py <HydroLAKES_polys_v10_shp.zip> RWA/ADM1 RWA/ADM2
 The build reads the zip as downloaded and refuses one whose sha256 differs from the one it names. It needs
 `geopandas`, `pyogrio`, `shapely` and `pyproj`.
 
+## Water inside the levels: OpenStreetMap river areas
+
+HydroLAKES has no rivers. So that a unit's land leaves out wide rivers as well as lakes, some held levels also have
+the river areas inside their units from OpenStreetMap, as Geofabrik publishes them in its free shapefiles: the
+`gis_osm_water_a_free_1.shp` layer, class `riverbank` (a river drawn as an area). A river mapped only as a line has no
+area and is not here, so a unit's river area is what mappers have drawn, not all the river there is.
+
+```
+<ISO3>/water/osm-riverbanks/
+  parts/pNNN.geojson  every river area inside a unit of any of the country's held levels, once, as published
+  provenance.json     the extract's URL, date, size, sha256 and md5, the licence, the parts' rule and the counts
+<ISO3>/<ADM>/water/osm-riverbanks/
+  units.csv           one row per unit: shapeID, name, river areas, river km², river km² not already lake, unit km², river share
+  rivers.csv          one row per river area: osm_id, name, the part holding it, and the units it touches
+  provenance.json     the level's boundaryID and the counts
+```
+
+- **Not counted twice.** Where OpenStreetMap's river area and a HydroLAKES lake overlap (a river widening into a
+  reservoir), `river_km2_not_lake` is the river area outside the lakes. A unit's land is
+  `unit_km2 − lake_km2 − river_km2_not_lake`.
+- **The licence.** ODbL 1.0, share-alike, © OpenStreetMap contributors. These files are held in their own
+  `osm-riverbanks` folders, apart from the CC BY lakes and boundaries, and anything made from them carries ODbL.
+- **Levels drawn differently.** geoBoundaries draws Rwanda's ADM1 and ADM2 with outlines that do not match: land
+  inside ADM2 and not ADM1 is 40.0 km² (4.6 km² of it river), and inside ADM1 and not ADM2 is 28.0 km² (1.3 km²
+  river). Each level's figures are right for its own outlines, so the two levels' totals differ.
+- **Countries held**, so far (extract of 2026-12-25):
+
+| Country | Levels | River areas | River km² (not lake) | Parts | Size |
+|---|---|---|---|---|---|
+| RWA | ADM1 | 233, in 5 of 5 units | 23.5 (23.4) | 2 | 1.5 MB |
+| RWA | ADM2 | 233, in 21 of 30 units | 26.8 (26.6) | | |
+| SLE | ADM0 | 196 | 476.6 (475.4) | 3 | 2.3 MB |
+
+  Rwanda's 234 river areas, the union over both levels, are held once.
+
+```
+python scripts/build_riverbanks.py <country>-<YYMMDD>-free.shp.zip RWA/ADM1 RWA/ADM2
+```
+
+The build reads the zip as downloaded, checks its md5 against Geofabrik's `MD5SUMS` beside it, and subtracts the
+country's HydroLAKES lakes where they are held (build those first).
+
 ## Building a level
 
 ```

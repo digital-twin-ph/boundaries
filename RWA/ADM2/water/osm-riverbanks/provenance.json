@@ -1,0 +1,35 @@
+{
+  "level": "RWA-ADM2-39286606",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/africa/rwanda/rwanda-261225-free.shp.zip",
+    "file": "rwanda-261225-free.shp.zip",
+    "extract": "2026-12-25",
+    "bytes": 201490454,
+    "sha256": "25faf42d49946515f8524ec86bf1457d3a71ff39a9405bc7d786523c01cd0fdd",
+    "md5": "579775e6aab92c69ebab46803a60b3bc",
+    "retrieved": "2026-12-26",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "riversHeldIn": "RWA/water/osm-riverbanks/parts/, the part named in rivers.csv",
+  "assignment": "A river area is in a unit where their polygons intersect with an area above zero. river_km2 is the geodesic area (WGS84) of the union of the unit's river areas inside it; river_km2_not_lake is that less the HydroLAKES lakes held for the country, so a unit's land is unit_km2 − lake_km2 − river_km2_not_lake.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "counts": {
+    "units": 30,
+    "unitsWithRivers": 21,
+    "rivers": 233,
+    "riversInBox": 235
+  },
+  "reviewed": {
+    "last": "2026-12-26",
+    "next_due": "2027-06-26"
+  }
+}

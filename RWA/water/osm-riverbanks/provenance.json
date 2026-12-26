@@ -1,0 +1,53 @@
+{
+  "country": "RWA",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/africa/rwanda/rwanda-261225-free.shp.zip",
+    "file": "rwanda-261225-free.shp.zip",
+    "extract": "2026-12-25",
+    "bytes": 201490454,
+    "sha256": "25faf42d49946515f8524ec86bf1457d3a71ff39a9405bc7d786523c01cd0fdd",
+    "md5": "579775e6aab92c69ebab46803a60b3bc",
+    "retrieved": "2026-12-26",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "rivers": "Every river area inside a unit of any level listed, once: the union over the levels.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "levels": [
+    "RWA/ADM1",
+    "RWA/ADM2"
+  ],
+  "counts": {
+    "rivers": 234
+  },
+  "parts": {
+    "rule": "River areas ordered along a Hilbert curve (order 16) through each one's interior point over their extent, then cut into parts of at most 1,000,000 bytes; a larger one is a part alone.",
+    "count": 2,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "rivers": 212,
+        "bytes": 994733,
+        "sha256": "6b4a76b3cd6310a440fdd16c08c902d51086d87d688ad129ec563fdd3ba7b0c8"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "rivers": 22,
+        "bytes": 470142,
+        "sha256": "43a6fa9b1cfc7767fa4fe2dfaeb3cb59148e481cf4f257dc4ec870594c2b0c83"
+      }
+    ]
+  },
+  "reviewed": {
+    "last": "2026-12-26",
+    "next_due": "2027-06-26"
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "country": "SLE",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/africa/sierra-leone/sierra-leone-261225-free.shp.zip",
+    "file": "sierra-leone-261225-free.shp.zip",
+    "extract": "2026-12-25",
+    "bytes": 111500298,
+    "sha256": "370af5ff0531beaa452fc2d2f0e70f54a9c17a95d8a73a6c0c9903bf84069cc3",
+    "md5": "9fc91b2f9b78f50934dbb1bc53fd0d37",
+    "retrieved": "2026-12-26",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "rivers": "Every river area inside a unit of any level listed, once: the union over the levels.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "levels": [
+    "SLE/ADM0"
+  ],
+  "counts": {
+    "rivers": 196
+  },
+  "parts": {
+    "rule": "River areas ordered along a Hilbert curve (order 16) through each one's interior point over their extent, then cut into parts of at most 1,000,000 bytes; a larger one is a part alone.",
+    "count": 3,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "rivers": 87,
+        "bytes": 996350,
+        "sha256": "f3cd78621325d95c891d5832b55ff7f28d5f2033da99406aaefb69ff7a0d8744"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "rivers": 77,
+        "bytes": 983034,
+        "sha256": "55888417502de4d04bbb032ca67772e3753fbad980c5b20c17d98c293c5c5072"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "rivers": 32,
+        "bytes": 296543,
+        "sha256": "df61e779567419edc19f107e961feec50e93132ef3df605596b05074dd651dc3"
+      }
+    ]
+  },
+  "reviewed": {
+    "last": "2026-12-26",
+    "next_due": "2027-06-26"
+  }
+}

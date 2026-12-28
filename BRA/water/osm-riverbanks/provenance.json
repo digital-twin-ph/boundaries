@@ -21,7 +21,7 @@
   },
   "rivers": "Every river area inside a unit of any level listed, once: the union over the levels.",
   "notIn": "A river mapped only as a line has no area and is not here.",
-  "covers": "Only the units of BRA/ADM1 named Espirito Santo, Minas Gerais, Rio de Jeneiro, Sao Paulo, and of a finer level those whose interior point lies in them: the extract is of part of the country, so the other units are not listed.",
+  "covers": "Only Geofabrik's sudeste region: the units of BRA/ADM1 named Espirito Santo, Minas Gerais, Rio de Jeneiro, Sao Paulo, and of a finer level those whose interior point lies in them. The other units of the country are not listed.",
   "levels": [
     "BRA/ADM1",
     "BRA/ADM2"

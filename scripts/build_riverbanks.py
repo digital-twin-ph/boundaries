@@ -62,6 +62,15 @@ def lakes_of(iso3):
     return unary_union([g if g.is_valid else make_valid(g) for g in gs]) if gs else None
 
 
+def covers_of(region):
+    """What an extract of part of a country covers, in words, for both provenance files; nothing for a whole country."""
+    if region not in COVERS:
+        return {}
+    level, names = COVERS[region]
+    return {'covers': f"Only Geofabrik's {region} region: the units of {level} named {', '.join(names)}, and of a finer "
+                      "level those whose interior point lies in them. The other units of the country are not listed."}
+
+
 def covered(region):
     """The area an extract of part of a country covers, as one geometry, or None where it covers the whole country."""
     if region not in COVERS:
@@ -146,9 +155,7 @@ def build_country(zip_path, iso3, levels, recorded):
         'country': iso3, 'source': source, 'licence': LICENCE,
         'rivers': 'Every river area inside a unit of any level listed, once: the union over the levels.',
         'notIn': 'A river mapped only as a line has no area and is not here.',
-        **({'covers': f"Only the units of {COVERS[recorded['region']][0]} named {', '.join(COVERS[recorded['region']][1])}, "
-                      "and of a finer level those whose interior point lies in them: the extract is of part of the "
-                      "country, so the other units are not listed."} if recorded['region'] in COVERS else {}),
+        **covers_of(recorded['region']),
         'levels': sorted(levels), 'counts': {'rivers': len(union)},
         'parts': {'rule': RULE, 'count': len(files), 'files': files}, 'reviewed': reviewed,
     }, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
@@ -183,6 +190,7 @@ def build_country(zip_path, iso3, levels, recorded):
                           'that less the HydroLAKES lakes held for the country, so a unit\'s land is unit_km2 − lake_km2 − '
                           'river_km2_not_lake.',
             'notIn': 'A river mapped only as a line has no area and is not here.',
+            **covers_of(recorded['region']),
             'counts': {'units': len(units), 'unitsWithRivers': with_rivers, 'rivers': len(found), 'riversInBox': in_box},
             'reviewed': reviewed,
         }, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')

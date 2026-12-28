@@ -22,6 +22,7 @@
   "riversHeldIn": "BRA/water/osm-riverbanks/parts/, the part named in rivers.csv",
   "assignment": "A river area is in a unit where their polygons intersect with an area above zero. river_km2 is the geodesic area (WGS84) of the union of the unit's river areas inside it; river_km2_not_lake is that less the HydroLAKES lakes held for the country, so a unit's land is unit_km2 − lake_km2 − river_km2_not_lake.",
   "notIn": "A river mapped only as a line has no area and is not here.",
+  "covers": "Only Geofabrik's sudeste region: the units of BRA/ADM1 named Espirito Santo, Minas Gerais, Rio de Jeneiro, Sao Paulo, and of a finer level those whose interior point lies in them. The other units of the country are not listed.",
   "counts": {
     "units": 4,
     "unitsWithRivers": 4,

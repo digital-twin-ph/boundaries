@@ -1,0 +1,88 @@
+{
+  "country": "KOR",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/asia/south-korea/south-korea-261227-free.shp.zip",
+    "file": "south-korea-261227-free.shp.zip",
+    "extract": "2026-12-27",
+    "bytes": 597775103,
+    "sha256": "21033b85933e96dbffacabbc271c427fb4af5fcbed4f13373fbe299b62aa5b00",
+    "md5": "c4458488f601dff207d64635bad5e8f2",
+    "retrieved": "2026-12-28",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "rivers": "Every river area inside a unit of any level listed, once: the union over the levels.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "levels": [
+    "KOR/ADM1"
+  ],
+  "counts": {
+    "rivers": 2060
+  },
+  "parts": {
+    "rule": "River areas ordered along a Hilbert curve (order 16) through each one's interior point over their extent, then cut into parts of at most 1,000,000 bytes; a larger one is a part alone.",
+    "count": 8,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "rivers": 459,
+        "bytes": 997160,
+        "sha256": "e66f444ecdb7491124755f988f6f3d281a58ec1ef9749521e30a58392d05cdc8"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "rivers": 329,
+        "bytes": 995873,
+        "sha256": "55bc817f6b1afecb9ab6d51345ccf5e0935c1adb8e7b131cf6ea0f35a73014a0"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "rivers": 198,
+        "bytes": 993079,
+        "sha256": "18bf201f0e78d22d69914999eec9ba6b9a149b3cb8a53771c1aaf9dbedeb30b7"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "rivers": 248,
+        "bytes": 999359,
+        "sha256": "d0cf1b7b26e3eafb21e3c8745f3638e7727733d9015d776c29242a579dc87b65"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "rivers": 213,
+        "bytes": 990503,
+        "sha256": "a81b3207918b042356e4c6f7fca12711166bdd8d40b753b43d5575ae6a9beeeb"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "rivers": 196,
+        "bytes": 998467,
+        "sha256": "88be4247622ef3f2f05f91250dfd19b84213b7fcae483df8f09fdf83f303560e"
+      },
+      {
+        "file": "parts/p007.geojson",
+        "rivers": 252,
+        "bytes": 992628,
+        "sha256": "057301f6cb1f0778235dd7635ff8bf45b03a15e41e48d984b1c113cbce4027a3"
+      },
+      {
+        "file": "parts/p008.geojson",
+        "rivers": 165,
+        "bytes": 369896,
+        "sha256": "57fbb9fd139d03a174733bed7c108c5a32876045d19554093475b79e304ade29"
+      }
+    ]
+  },
+  "reviewed": {
+    "last": "2026-12-28",
+    "next_due": "2027-06-28"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "level": "COD-ADM1-28894549",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/africa/congo-democratic-republic/congo-democratic-republic-261227-free.shp.zip",
+    "file": "congo-democratic-republic-261227-free.shp.zip",
+    "extract": "2026-12-27",
+    "bytes": 1232729837,
+    "sha256": "6ccf389ae946437ec47db5675e24fbbf320b6b16c7f54bdc1477732e980880e2",
+    "md5": "a312f71961034399a0e9395101b7d659",
+    "retrieved": "2026-12-28",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "riversHeldIn": "COD/water/osm-riverbanks/parts/, the part named in rivers.csv",
+  "assignment": "A river area is in a unit where their polygons intersect with an area above zero. river_km2 is the geodesic area (WGS84) of the union of the unit's river areas inside it; river_km2_not_lake is that less the HydroLAKES lakes held for the country, so a unit's land is unit_km2 − lake_km2 − river_km2_not_lake.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "counts": {
+    "units": 26,
+    "unitsWithRivers": 26,
+    "rivers": 1734,
+    "riversInBox": 1786
+  },
+  "reviewed": {
+    "last": "2026-12-28",
+    "next_due": "2027-06-28"
+  }
+}

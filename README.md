@@ -173,15 +173,26 @@ area and is not here, so a unit's river area is what mappers have drawn, not all
 - **Levels drawn differently.** geoBoundaries draws Rwanda's ADM1 and ADM2 with outlines that do not match: land
   inside ADM2 and not ADM1 is 40.0 km² (4.6 km² of it river), and inside ADM1 and not ADM2 is 28.0 km² (1.3 km²
   river). Each level's figures are right for its own outlines, so the two levels' totals differ.
-- **Countries held**, so far (extract of 2026-12-25):
+- **Part of a country.** Geofabrik has no single free shapefile for Brazil, so Brazil's river areas are from its
+  Sudeste region: Espírito Santo, Minas Gerais, Rio de Janeiro and São Paulo (spelled as geoBoundaries spells them,
+  `COVERS` in the script). Only those four states are listed, and of ADM2 the municipalities whose interior point lies
+  in them; the other 23 states are not in `units.csv`, so Fieldwork gives them no land figure rather than land with
+  their rivers left in.
+- **Countries held**, so far (extracts of 2026-12-25 and 2026-12-27):
 
 | Country | Levels | River areas | River km² (not lake) | Parts | Size |
 |---|---|---|---|---|---|
 | RWA | ADM1 | 233, in 5 of 5 units | 23.5 (23.4) | 2 | 1.5 MB |
 | RWA | ADM2 | 233, in 21 of 30 units | 26.8 (26.6) | | |
 | SLE | ADM0 | 196 | 476.6 (475.4) | 3 | 2.3 MB |
+| COD | ADM1 | 1,734, in 26 of 26 units | 13,096.2 (13,020.4) | 48 | 44 MB |
+| COD | ADM2 | 1,711, in 154 of 189 units | 12,530.9 (12,455.5) | | |
+| KOR | ADM1 | 2,060, in 17 of 17 units | 691.0 (645.4) | 8 | 7.0 MB |
+| BRA | ADM1 | 2,102, in 4 of 4 units (Sudeste only) | 2,153.5 (1,601.2) | 40 | 36 MB |
+| BRA | ADM2 | 2,103, in 662 of 1,666 units (Sudeste only) | 2,063.0 (1,589.5) | | |
 
-  Rwanda's 234 river areas, the union over both levels, are held once.
+  Rwanda's 234 river areas, the union over both levels, are held once. DR Congo's two levels differ by 565 km² of river, as Rwanda's do, by their outlines; where
+  is not measured here.
 
 ```
 python scripts/build_riverbanks.py <country>-<YYMMDD>-free.shp.zip RWA/ADM1 RWA/ADM2

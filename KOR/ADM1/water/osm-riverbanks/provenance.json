@@ -1,0 +1,35 @@
+{
+  "level": "KOR-ADM1-68945753",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/asia/south-korea/south-korea-261227-free.shp.zip",
+    "file": "south-korea-261227-free.shp.zip",
+    "extract": "2026-12-27",
+    "bytes": 597775103,
+    "sha256": "21033b85933e96dbffacabbc271c427fb4af5fcbed4f13373fbe299b62aa5b00",
+    "md5": "c4458488f601dff207d64635bad5e8f2",
+    "retrieved": "2026-12-28",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "riversHeldIn": "KOR/water/osm-riverbanks/parts/, the part named in rivers.csv",
+  "assignment": "A river area is in a unit where their polygons intersect with an area above zero. river_km2 is the geodesic area (WGS84) of the union of the unit's river areas inside it; river_km2_not_lake is that less the HydroLAKES lakes held for the country, so a unit's land is unit_km2 − lake_km2 − river_km2_not_lake.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "counts": {
+    "units": 17,
+    "unitsWithRivers": 17,
+    "rivers": 2060,
+    "riversInBox": 2096
+  },
+  "reviewed": {
+    "last": "2026-12-28",
+    "next_due": "2027-06-28"
+  }
+}

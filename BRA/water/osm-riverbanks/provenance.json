@@ -1,0 +1,282 @@
+{
+  "country": "BRA",
+  "source": {
+    "name": "OpenStreetMap, through Geofabrik's free shapefiles",
+    "publisher": "Geofabrik GmbH",
+    "url": "https://download.geofabrik.de/south-america/brazil/sudeste/sudeste-261227-free.shp.zip",
+    "file": "sudeste-261227-free.shp.zip",
+    "extract": "2026-12-27",
+    "bytes": 2249239667,
+    "sha256": "127b611e01033d9935afa56fa085efafc733521c6fe1a671b91782b457d59d6f",
+    "md5": "e718e37cfb83a2fc0f8cf478d730db31",
+    "retrieved": "2026-12-28",
+    "layer": "gis_osm_water_a_free_1.shp",
+    "class": "riverbank"
+  },
+  "licence": {
+    "stated": "Open Data Commons Open Database License 1.0 (ODbL 1.0)",
+    "shareAlike": true,
+    "attribution": "© OpenStreetMap contributors",
+    "source": "https://www.openstreetmap.org/copyright; Geofabrik's free shapefiles carry the same licence"
+  },
+  "rivers": "Every river area inside a unit of any level listed, once: the union over the levels.",
+  "notIn": "A river mapped only as a line has no area and is not here.",
+  "covers": "Only the units of BRA/ADM1 named Espirito Santo, Minas Gerais, Rio de Jeneiro, Sao Paulo, and of a finer level those whose interior point lies in them: the extract is of part of the country, so the other units are not listed.",
+  "levels": [
+    "BRA/ADM1",
+    "BRA/ADM2"
+  ],
+  "counts": {
+    "rivers": 2122
+  },
+  "parts": {
+    "rule": "River areas ordered along a Hilbert curve (order 16) through each one's interior point over their extent, then cut into parts of at most 1,000,000 bytes; a larger one is a part alone.",
+    "count": 40,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "rivers": 73,
+        "bytes": 949397,
+        "sha256": "93943602c3c7272b84adfb58aa3a30dee9ffe9cf205e405452b7f1e38f2338dd"
+      },
+      {
+        "file": "parts/p002.geojson",
+        "rivers": 80,
+        "bytes": 980644,
+        "sha256": "e1b42e9b4b2dfe027efbba137a7bfeba67a1b415581d93557fa46af43ee78e7b"
+      },
+      {
+        "file": "parts/p003.geojson",
+        "rivers": 136,
+        "bytes": 972740,
+        "sha256": "fbe3dfb6c5bfe68a7e38229fb58aac5819edbf76fd9ddf634d3d17267542911b"
+      },
+      {
+        "file": "parts/p004.geojson",
+        "rivers": 131,
+        "bytes": 995902,
+        "sha256": "7790d421f4cbcb46e932d4a5ea7baff6307502235dd6c8a1d01bfd4fcd757862"
+      },
+      {
+        "file": "parts/p005.geojson",
+        "rivers": 135,
+        "bytes": 935213,
+        "sha256": "8249744ef7d16af29f6687cf52579efb0ce3b3f72c4d8c13d4ff7cd90ec7b888"
+      },
+      {
+        "file": "parts/p006.geojson",
+        "rivers": 17,
+        "bytes": 966822,
+        "sha256": "4b2bdac81c646650b70f8ab25fdd05cdb44c46a1250da0e10dc904c0ef8ab4a1"
+      },
+      {
+        "file": "parts/p007.geojson",
+        "rivers": 42,
+        "bytes": 898979,
+        "sha256": "3392570bd60d70abfd5500886911ffd71662a4aae5233d64dbd5d1938f01f673"
+      },
+      {
+        "file": "parts/p008.geojson",
+        "rivers": 75,
+        "bytes": 707120,
+        "sha256": "153ffbcb575cc9d9a7f469bd442d9fe0507c07488ecdff50823341c244fdb0a7"
+      },
+      {
+        "file": "parts/p009.geojson",
+        "rivers": 25,
+        "bytes": 873544,
+        "sha256": "8adeda2f6721a78ca0bfcbe4e9617dda9c4dc1811f276828144988e44ffd5438"
+      },
+      {
+        "file": "parts/p010.geojson",
+        "rivers": 56,
+        "bytes": 995511,
+        "sha256": "6508a872c28c4a4541d604dec6690ea9c35c997aa590c3af16402ac46d249c45"
+      },
+      {
+        "file": "parts/p011.geojson",
+        "rivers": 49,
+        "bytes": 91945,
+        "sha256": "f56024c418ae65049cd92ced5bd6e210aafc3328fd399e5d2a5790bb5d9f22d2"
+      },
+      {
+        "file": "parts/p012.geojson",
+        "rivers": 1,
+        "bytes": 1886878,
+        "sha256": "ec4f99f2fdff402b43ef0a9b0dbd87dbc8e721ed4db33d2bc56dd0d82c84abda"
+      },
+      {
+        "file": "parts/p013.geojson",
+        "rivers": 69,
+        "bytes": 988623,
+        "sha256": "d98559776012d583f17b4c8b6032358f52c62821e3fa71c27e7792a47c37de51"
+      },
+      {
+        "file": "parts/p014.geojson",
+        "rivers": 49,
+        "bytes": 974586,
+        "sha256": "d555edc31f7c2183de3f4aef25b4a4b3497576446427e7c4df4aa6d29d36c9f0"
+      },
+      {
+        "file": "parts/p015.geojson",
+        "rivers": 11,
+        "bytes": 530140,
+        "sha256": "fdade44e80862edf70751a7066a964365798322819d1f933b3218d589e212956"
+      },
+      {
+        "file": "parts/p016.geojson",
+        "rivers": 1,
+        "bytes": 1239478,
+        "sha256": "0a587fb1b136075e8c1661d53c42934197d3f2d72f95179b9ff2066e23af0b02"
+      },
+      {
+        "file": "parts/p017.geojson",
+        "rivers": 34,
+        "bytes": 994988,
+        "sha256": "f8624d826f4283b7aeceb1f206c047dc8425e96a83c165c647203ffbb89e3a3b"
+      },
+      {
+        "file": "parts/p018.geojson",
+        "rivers": 36,
+        "bytes": 993067,
+        "sha256": "217afe6da96d7b9a6802ecd3e4530e6436283b4e587624ee9e38b87a17d9ecbc"
+      },
+      {
+        "file": "parts/p019.geojson",
+        "rivers": 12,
+        "bytes": 903067,
+        "sha256": "2fb9e507256e4aea57803c92719ba107ded632cae91ed3605e6acde39fae6374"
+      },
+      {
+        "file": "parts/p020.geojson",
+        "rivers": 30,
+        "bytes": 994162,
+        "sha256": "060ec75c6103aac6c17d3d5ed0fc77716b6fd02868538de2d738bae28bb35255"
+      },
+      {
+        "file": "parts/p021.geojson",
+        "rivers": 51,
+        "bytes": 984449,
+        "sha256": "98f8dd1832abf86f5fc9be60bd770e29da9c8834dd49f594cbffe041286abb90"
+      },
+      {
+        "file": "parts/p022.geojson",
+        "rivers": 22,
+        "bytes": 941858,
+        "sha256": "58fd702249352d005a1eb344ea38fae1835e81490edc4e0d7c59ae1bb48db9a5"
+      },
+      {
+        "file": "parts/p023.geojson",
+        "rivers": 29,
+        "bytes": 950822,
+        "sha256": "20d5332cb8502a7de2fcee9ff828ce7e3aba8027cd88fcbb4abc7837f39312a7"
+      },
+      {
+        "file": "parts/p024.geojson",
+        "rivers": 28,
+        "bytes": 959633,
+        "sha256": "3dbae6d4cf923e868237a6d9865a630dda6bc855a522e41477665251d6bb5b2e"
+      },
+      {
+        "file": "parts/p025.geojson",
+        "rivers": 23,
+        "bytes": 977463,
+        "sha256": "45e049ddab8df21189f795aeb443d15da5791dbe16c07ec0eb50dcea6eb44b8e"
+      },
+      {
+        "file": "parts/p026.geojson",
+        "rivers": 21,
+        "bytes": 746221,
+        "sha256": "8fa291a0c1442ddb4ec648d06665af3ece736414c5c264b12aaebc7ff0a645ec"
+      },
+      {
+        "file": "parts/p027.geojson",
+        "rivers": 9,
+        "bytes": 944332,
+        "sha256": "08da02f7b2d7871a15a4bfdd5d3b0299fadf460cc618544dc496db53610b1ecd"
+      },
+      {
+        "file": "parts/p028.geojson",
+        "rivers": 8,
+        "bytes": 938793,
+        "sha256": "7654f2b60e70274fff17946d09c11d9e5e0bc1153f92bb49faffa28f400b8065"
+      },
+      {
+        "file": "parts/p029.geojson",
+        "rivers": 35,
+        "bytes": 978561,
+        "sha256": "3f35dfce70a61b1808c419d684731a457c6670833b865e1434b1b40996558850"
+      },
+      {
+        "file": "parts/p030.geojson",
+        "rivers": 18,
+        "bytes": 824297,
+        "sha256": "58fdd2c0628b9e9923b16e8ae866a0310033a3b6aa1952a374379defad39e9e1"
+      },
+      {
+        "file": "parts/p031.geojson",
+        "rivers": 90,
+        "bytes": 952650,
+        "sha256": "53865ad10fced9529ae2d2ca099353b85aeb0c9b59c03bc3c671b44db3ecaacc"
+      },
+      {
+        "file": "parts/p032.geojson",
+        "rivers": 38,
+        "bytes": 981103,
+        "sha256": "5cc66e5d97a848be306919536275464ec05221da83a81a1b4fc012ac5a73230e"
+      },
+      {
+        "file": "parts/p033.geojson",
+        "rivers": 23,
+        "bytes": 965519,
+        "sha256": "c33fda3632bf1364875a1e7c91f984a630d2108c8a4514bb8d478086dc1d4289"
+      },
+      {
+        "file": "parts/p034.geojson",
+        "rivers": 19,
+        "bytes": 804412,
+        "sha256": "6e9c93144b8742ddbd12d561874441fe9a2f2b8b00bcde2282141ca99929f6e7"
+      },
+      {
+        "file": "parts/p035.geojson",
+        "rivers": 3,
+        "bytes": 715861,
+        "sha256": "acf050ef35da93ae79108b0a6e1a8188aabca687ad2e2a140754bd05180daa90"
+      },
+      {
+        "file": "parts/p036.geojson",
+        "rivers": 88,
+        "bytes": 993429,
+        "sha256": "338a13e310fc02cc176b6dc6e2817da9d6babc049d31e7ce1550c33cbd27a906"
+      },
+      {
+        "file": "parts/p037.geojson",
+        "rivers": 59,
+        "bytes": 994367,
+        "sha256": "7dbbc8e1e7a77ac42e32f369dc50ff96c6a09f21f9940ef6033db3fb4c8b19e0"
+      },
+      {
+        "file": "parts/p038.geojson",
+        "rivers": 124,
+        "bytes": 993400,
+        "sha256": "ae7d968dff7f4e1bb66184237fce74a124a1abc009c62a7512475aebe1ca1c5f"
+      },
+      {
+        "file": "parts/p039.geojson",
+        "rivers": 207,
+        "bytes": 996589,
+        "sha256": "c9a88fc27c7df20f982c107a3e2947739ea29097b6f9dea1c24e06e2b03ff4f9"
+      },
+      {
+        "file": "parts/p040.geojson",
+        "rivers": 165,
+        "bytes": 891031,
+        "sha256": "649f05eb3b7b6f5419bfa7523895541a17e2fcde386e9d04faa8e47a203b825e"
+      }
+    ]
+  },
+  "reviewed": {
+    "last": "2026-12-28",
+    "next_due": "2027-06-28"
+  }
+}

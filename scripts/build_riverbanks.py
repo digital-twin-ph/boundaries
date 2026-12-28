@@ -41,6 +41,15 @@ CLASS = 'riverbank'
 NAME = re.compile(r'^(?P<region>[a-z-]+)-(?P<date>\d{6})-free\.shp\.zip$')
 RULE = (f'River areas ordered along a Hilbert curve (order 16) through each one\'s interior point over their extent, '
         f'then cut into parts of at most {PART_BYTES:,} bytes; a larger one is a part alone.')
+# WHERE EACH EXTRACT IS PUBLISHED, by its region's name: Geofabrik files a country under its continent, and a country too
+# large for one free shapefile under its regions.
+PUBLISHED = {'rwanda': 'africa', 'sierra-leone': 'africa', 'congo-democratic-republic': 'africa',
+             'south-korea': 'asia', 'sudeste': 'south-america/brazil'}
+# AN EXTRACT OF PART OF A COUNTRY covers only some of its units. Geofabrik's Sudeste is four of Brazil's 27 states, so
+# a unit elsewhere is not written at all: a unit the river list does not hold has no land figure in Fieldwork, never land
+# with its rivers left in. The states as geoBoundaries spells them; a unit of a finer level is covered where its interior
+# point lies in one of them.
+COVERS = {'sudeste': ('BRA/ADM1', ('Espirito Santo', 'Minas Gerais', 'Rio de Jeneiro', 'Sao Paulo'))}
 LICENCE = {'stated': 'Open Data Commons Open Database License 1.0 (ODbL 1.0)', 'shareAlike': True,
            'attribution': '© OpenStreetMap contributors',
            'source': 'https://www.openstreetmap.org/copyright; Geofabrik\'s free shapefiles carry the same licence'}
@@ -53,9 +62,23 @@ def lakes_of(iso3):
     return unary_union([g if g.is_valid else make_valid(g) for g in gs]) if gs else None
 
 
-def assign(zip_path, held):
+def covered(region):
+    """The area an extract of part of a country covers, as one geometry, or None where it covers the whole country."""
+    if region not in COVERS:
+        return None
+    level, names = COVERS[region]
+    held = [u for u in units_of(HERE / level) if u[1] in names]
+    if len(held) != len(names):
+        sys.exit(f'{region}: {level} holds {sorted(u[1] for u in held)}, not all of {sorted(names)}.')
+    return unary_union([u[3] for u in held])
+
+
+def assign(zip_path, held, region):
     level = HERE / held
     units = units_of(level)
+    within = covered(region)
+    if within is not None:
+        units = [u for u in units if within.contains(u[3].representative_point())]
     box = (min(u[3].bounds[0] for u in units), min(u[3].bounds[1] for u in units),
            max(u[3].bounds[2] for u in units), max(u[3].bounds[3] for u in units))
     areas = pyogrio.read_dataframe(f'/vsizip/{zip_path}/{LAYER}', bbox=box)
@@ -108,7 +131,7 @@ def write_parts(out, found):
 def build_country(zip_path, iso3, levels, recorded):
     today = date.today()
     reviewed = {'last': today.isoformat(), 'next_due': (today + timedelta(days=182)).isoformat()}
-    built = {held: assign(zip_path, held) for held in levels}
+    built = {held: assign(zip_path, held, recorded['region']) for held in levels}
     union = {}
     for _, found, _ in built.values():
         union.update(found)
@@ -123,6 +146,9 @@ def build_country(zip_path, iso3, levels, recorded):
         'country': iso3, 'source': source, 'licence': LICENCE,
         'rivers': 'Every river area inside a unit of any level listed, once: the union over the levels.',
         'notIn': 'A river mapped only as a line has no area and is not here.',
+        **({'covers': f"Only the units of {COVERS[recorded['region']][0]} named {', '.join(COVERS[recorded['region']][1])}, "
+                      "and of a finer level those whose interior point lies in them: the extract is of part of the "
+                      "country, so the other units are not listed."} if recorded['region'] in COVERS else {}),
         'levels': sorted(levels), 'counts': {'rivers': len(union)},
         'parts': {'rule': RULE, 'count': len(files), 'files': files}, 'reviewed': reviewed,
     }, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
@@ -170,15 +196,22 @@ if __name__ == '__main__':
     m = NAME.match(zip_path.name)
     if not m:
         sys.exit(f'{zip_path.name} is not a dated Geofabrik extract, <region>-<yymmdd>-free.shp.zip.')
-    md5 = hashlib.md5(open(zip_path, 'rb').read()).hexdigest()
+    md5 = hashlib.md5()
+    with open(zip_path, 'rb') as f:
+        for block in iter(lambda: f.read(1 << 24), b''):
+            md5.update(block)
+    md5 = md5.hexdigest()
     sums = {line.split()[1]: line.split()[0] for line in open(zip_path.parent / 'MD5SUMS') if line.strip()}
     if sums.get(zip_path.name) != md5:
         sys.exit(f'{zip_path.name}: md5 {md5} is not the one Geofabrik published, {sums.get(zip_path.name)}.')
+    if m['region'] not in PUBLISHED:
+        sys.exit(f'{m["region"]}: where Geofabrik publishes it is not known here; add it to PUBLISHED.')
     d = m['date']
     recorded = {'bytes': zip_path.stat().st_size, 'sha256': sha256(zip_path), 'md5': md5,
                 'extract': f'20{d[:2]}-{d[2:4]}-{d[4:]}',
                 'retrieved': date.fromtimestamp(zip_path.stat().st_mtime).isoformat(),
-                'url': f'https://download.geofabrik.de/africa/{m["region"]}/{zip_path.name}'}
+                'region': m['region'],
+                'url': f'https://download.geofabrik.de/{PUBLISHED[m["region"]]}/{m["region"]}/{zip_path.name}'}
     by_country = {}
     for held in sys.argv[2:]:
         by_country.setdefault(held.split('/')[0], []).append(held)

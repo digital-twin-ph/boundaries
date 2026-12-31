@@ -1,0 +1,51 @@
+{
+  "boundaryID": "SLE-ADM2-65957751",
+  "iso3": "SLE",
+  "level": "ADM2",
+  "name": "Sierra Leone",
+  "canonical": "Districts",
+  "yearRepresented": "2017",
+  "licence": {
+    "stated": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "source": "https://data.humdata.org/dataset/sierra-leone-all-ad-min-level-boundaries",
+    "shareAlike": false
+  },
+  "drawnBy": "Government of Sierra Leone, OCHA ROWCA",
+  "drawnByURL": "https://data.humdata.org/dataset/sierra-leone-all-ad-min-level-boundaries",
+  "release": {
+    "service": "geoBoundaries",
+    "set": "gbOpen",
+    "buildDate": "Dec 15, 2026",
+    "sourceDataUpdateDate": "Wed Apr 5 10:25:26 2023",
+    "describedAt": "https://www.geoboundaries.org/api/current/gbOpen/SLE/ADM2/"
+  },
+  "source": {
+    "url": "https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/SLE/ADM2/geoBoundaries-SLE-ADM2.geojson",
+    "documentedURL": "https://www.geoboundaries.org/data/snapshots/64c2d8ecd0fe8481558ab931dbeeb8a5f74353ee79406e3b10576d22fb4e03ed/gbOpen/SLE/ADM2/geoBoundaries-SLE-ADM2.geojson",
+    "bytes": 852357,
+    "sha256": "968956ce0902ed846b72a14e3a1a90e9d179b8c142776bdf9a6addfda9bd1322",
+    "retrieved": "2026-12-31"
+  },
+  "parts": {
+    "rule": "Units ordered along a Hilbert curve (order 16) through each unit's interior point over the level's extent, then cut into parts of at most 1,000,000 bytes; a larger unit is a part alone.",
+    "count": 1,
+    "files": [
+      {
+        "file": "parts/p001.geojson",
+        "units": 14,
+        "bytes": 852356,
+        "sha256": "a7198f02696ac6a90d135ba546014c4a0ff35105bf92eba3a93535269c9b35d5"
+      }
+    ]
+  },
+  "checked": {
+    "units in the file": 14,
+    "admUnitCount stated": 14,
+    "match": true,
+    "units in the parts": 14
+  },
+  "reviewed": {
+    "last": "2026-12-31",
+    "next_due": "2027-07-01"
+  }
+}
